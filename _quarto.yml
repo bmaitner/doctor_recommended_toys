@@ -6,12 +6,14 @@ project:
     - "posts/**/*.qmd"
     - "posts/**/*.md"
     - "!posts/_template/"
+  # Copied to the published site so GitHub Pages keeps the custom domain.
+  resources:
+    - CNAME
 
 website:
   title: "Doctor Recommended Toys"
   description: "Academics writing about toys, action figures and play."
-  # Change this (and see README, "Custom domain") when the domain is connected.
-  site-url: https://bmaitner.github.io/doctor_recommended_toys/
+  site-url: https://doctorrecommendedtoys.com/
   repo-url: https://github.com/bmaitner/doctor_recommended_toys
   repo-actions: [edit, issue]
   favicon: assets/favicon.svg

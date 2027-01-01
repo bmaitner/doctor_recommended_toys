@@ -46,18 +46,10 @@ Posts with R or Python code are not run on the build server. Authors render loca
 
 ## Custom domain
 
-When the domain is ready:
+The site is served at `doctorrecommendedtoys.com`. Three things keep that working:
 
-1. **Settings > Pages > Custom domain**: enter the domain and save. Do this before changing DNS.
-2. Add a file called `CNAME` at the top of this repository containing only the domain, and list it in `_quarto.yml`:
+- The `CNAME` file at the top of this repository holds the domain. It is listed under `resources:` in `_quarto.yml` so that every publish copies it to the `gh-pages` branch; without it, GitHub Pages forgets the domain on the next publish.
+- `site-url` in `_quarto.yml` is set to the domain, so feeds, sitemaps and link previews use it.
+- DNS at the registrar points the domain at GitHub Pages: four `A` records for the bare domain and a `CNAME` record for `www`, as listed in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
-   ```yaml
-   project:
-     resources:
-       - CNAME
-   ```
-
-   Without this, each publish removes the domain setting from the `gh-pages` branch.
-3. Change `site-url` in `_quarto.yml` to `https://<your domain>/`.
-4. At the registrar, point the domain at GitHub Pages as described in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
-5. Tick **Enforce HTTPS** once GitHub offers it.
+To change the domain, edit `CNAME` and `site-url`, then update DNS.
