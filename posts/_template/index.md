@@ -10,6 +10,8 @@ date: 2027-01-01
 categories: [your field, kind of toy]
 image: your-image.jpg
 bibliography: references.bib
+# Optional: uncomment to let others reuse your post. Without it, you keep all rights.
+# license: "CC BY"
 ---
 
 Open with the toy and the question. One short paragraph that tells a curious non-specialist why they should keep reading.
@@ -35,6 +37,6 @@ Say here if you were given the toy, have a financial relationship with its maker
 
 <!--
 Before you submit:
-- Delete the lines in the header you don't need (url, orcid, image, bibliography).
+- Delete the lines in the header you don't need (url, orcid, image, bibliography, license).
 - Delete this comment and any template text you haven't replaced.
 -->

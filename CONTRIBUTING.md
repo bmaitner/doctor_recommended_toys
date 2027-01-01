@@ -62,10 +62,30 @@ The block between the `---` lines at the top of the template tells the site abou
 | `categories` | Two to four, in lower case. Check the home page and reuse existing ones where you can. |
 | `image` | Optional. File name of an image in your post's folder. |
 | `bibliography` | Delete this line if you have no citations. |
+| `license` | Optional. Add `license: "CC BY"` to let others reuse your post. Without it, you keep all rights. |
 
 ## Disclosure
 
 Say so in the post if you were given the toy for free, have a financial relationship with its maker, or are using affiliate links. A line at the end is enough.
+
+## Copyright and licence
+
+You keep the copyright in what you write and in the images you make. Posts are "all rights reserved" by default: other people can read, link to and briefly quote your post, but they need your permission to republish it.
+
+By submitting a post you confirm that:
+
+- it is your own work, and you have the right to publish everything in it, including any images;
+- you give Doctor Recommended Toys a non-exclusive, royalty-free licence to publish, display and distribute it as part of the site, its feed and its public GitHub repository, and to make minor edits agreed with you during review.
+
+This licence is non-exclusive, so you remain free to publish your post anywhere else. If you later want a post taken down, ask and we'll remove it from the site. Copies may remain in the repository's history and in other people's forks, which we can't recall.
+
+**Want to allow reuse?** Add a Creative Commons licence to your post's header, and a "Reuse" note will appear at the end of the post:
+
+```yaml
+license: "CC BY"
+```
+
+Code blocks in posts are released under the MIT licence, like the rest of the site's code, so that readers can reuse them. The details for the whole repository are in [LICENSE-CONTENT.md](https://github.com/bmaitner/doctor_recommended_toys/blob/main/LICENSE-CONTENT.md).
 
 ## Working on your own computer
 

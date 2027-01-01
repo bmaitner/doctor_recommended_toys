@@ -4,6 +4,10 @@ A blog where academics write about toys, action figures and play. Built with [Qu
 
 **Want to write a post?** See [CONTRIBUTING.md](CONTRIBUTING.md). You only need a web browser.
 
+## Licence
+
+Code is under the [MIT licence](LICENSE). Writing and visuals are not: posts belong to their authors, who may choose to add a Creative Commons licence. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+
 ## Layout
 
 | Path | What it is |
