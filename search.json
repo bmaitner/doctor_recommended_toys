@@ -53,7 +53,7 @@
     "href": "contribute.html#the-post-header",
     "title": "Write for us",
     "section": "The post header",
-    "text": "The post header\nThe block between the --- lines at the top of the template tells the site about your post.\n\n\n\n\n\n\n\nField\nWhat to put\n\n\n\n\ntitle\nYour headline.\n\n\ndescription\nOne or two sentences. Shown in the post list and in link previews.\n\n\nauthor\nYour name, affiliation and, if you like, a link and ORCID. Add a second - name: block for a co-author.\n\n\ndate\nThe date you submit, as YYYY-MM-DD. The editor may update it on publication.\n\n\ncategories\nTwo to four, in lower case. Check the home page and reuse existing ones where you can.\n\n\nimage\nOptional. File name of an image in your post’s folder.\n\n\nbibliography\nDelete this line if you have no citations."
+    "text": "The post header\nThe block between the --- lines at the top of the template tells the site about your post.\n\n\n\n\n\n\n\nField\nWhat to put\n\n\n\n\ntitle\nYour headline.\n\n\ndescription\nOne or two sentences. Shown in the post list and in link previews.\n\n\nauthor\nYour name, affiliation and, if you like, a link and ORCID. Add a second - name: block for a co-author.\n\n\ndate\nThe date you submit, as YYYY-MM-DD. The editor may update it on publication.\n\n\ncategories\nTwo to four, in lower case. Check the home page and reuse existing ones where you can.\n\n\nimage\nOptional. File name of an image in your post’s folder.\n\n\nbibliography\nDelete this line if you have no citations.\n\n\nlicense\nOptional. Add license: \"CC BY\" to let others reuse your post. Without it, you keep all rights."
   },
   {
     "objectID": "contribute.html#disclosure",
@@ -61,6 +61,13 @@
     "title": "Write for us",
     "section": "Disclosure",
     "text": "Disclosure\nSay so in the post if you were given the toy for free, have a financial relationship with its maker, or are using affiliate links. A line at the end is enough."
+  },
+  {
+    "objectID": "contribute.html#copyright-and-licence",
+    "href": "contribute.html#copyright-and-licence",
+    "title": "Write for us",
+    "section": "Copyright and licence",
+    "text": "Copyright and licence\nYou keep the copyright in what you write and in the images you make. Posts are “all rights reserved” by default: other people can read, link to and briefly quote your post, but they need your permission to republish it.\nBy submitting a post you confirm that:\n\nit is your own work, and you have the right to publish everything in it, including any images;\nyou give Doctor Recommended Toys a non-exclusive, royalty-free licence to publish, display and distribute it as part of the site, its feed and its public GitHub repository, and to make minor edits agreed with you during review.\n\nThis licence is non-exclusive, so you remain free to publish your post anywhere else. If you later want a post taken down, ask and we’ll remove it from the site. Copies may remain in the repository’s history and in other people’s forks, which we can’t recall.\nWant to allow reuse? Add a Creative Commons licence to your post’s header, and a “Reuse” note will appear at the end of the post:\nlicense: \"CC BY\"\nCode blocks in posts are released under the MIT licence, like the rest of the site’s code, so that readers can reuse them. The details for the whole repository are in LICENSE-CONTENT.md."
   },
   {
     "objectID": "contribute.html#working-on-your-own-computer",
