@@ -12,6 +12,191 @@
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
 <item>
+  <title>A census of the LEGO tree of life</title>
+  <dc:creator>Brian Maitner</dc:creator>
+  <link>https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>Toys are among the first models of the living world that children handle, but it is unclear how evenly they represent the tree of life. I used fan-contributed tags from the Brickset catalog to survey the organisms in 14,513 LEGO sets released from 1970 to 2026, assigning each of 162 organism tags to the most precise taxon its name allows. Mammals account for 40% of organism tags, compared with less than 1% of described species and a still smaller share of global biomass, while arthropods and plants are underrepresented and named only coarsely. Mammals’ share of organism tags fell from 77% in the 1970s to 31% in the 2020s as other groups were added. The proportion of sets with any organism tag rose over the same period, but so did the number of tags per set, so tags alone cannot show whether LEGO sets have become richer in wildlife.</p>
+</section>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>People play favorites with the living world. A few kinds of organisms, mostly large animals with backbones, get most of the attention, and the rest of the tree of life gets little. The unevenness shows up in science as well as in everyday life. Records of where species occur are heavily skewed toward a few groups, and the skew tracks public interest more closely than it tracks research effort <span class="citation" data-cites="troudet2017">(Troudet et al. 2017)</span> or ecological importance <span class="citation" data-cites="eisenhauer2019">(Eisenhauer et al. 2019)</span>. Plants in particular tend to be overlooked, a habit that <span class="citation" data-cites="wandersee1999">Wandersee and Schussler (1999)</span> named plant blindness.</p>
+<p>These preferences have to come from somewhere, and toys are a plausible place to look. A toy animal is one of the first curated versions of nature a child handles, and early representations of this kind may shape how children later think about animals <span class="citation" data-cites="mouquet2026">(Mouquet et al. 2026)</span>. A toy line also makes choices about which organisms are worth making and which can be left as scenery. Other media made for children make similar choices. Animals in award-winning picture books are mostly vertebrates, and mammals in particular <span class="citation" data-cites="hooykaas2022">(Hooykaas et al. 2022)</span>, and the animals that schoolchildren know and want to protect are largely the few exotic, charismatic species that dominate the internet <span class="citation" data-cites="ballouard2011">(Ballouard et al. 2011)</span>. If toys repeat the biases of the adults who design and buy them, they may help pass those biases on. Whether they do is an empirical question, and one that can be answered by counting.</p>
+<p>In the <a href="../../posts/2027-01-01-welcome/index.html">welcome post</a> I promised a look at which parts of the tree of life get left out of the toy box. Here I make a first attempt, using LEGO because its sets are unusually well documented. I ask three questions:</p>
+<ol type="1">
+<li>Which groups of organisms appear in LEGO sets, and at what taxonomic resolution are they named?</li>
+<li>How does that mix compare with the real world, measured by number of species and by biomass?</li>
+<li>Has the representation of organisms changed since 1970?</li>
+</ol>
+</section>
+<section id="methods" class="level2">
+<h2 class="anchored" data-anchor-id="methods">Methods</h2>
+<section id="set-data" class="level3">
+<h3 class="anchored" data-anchor-id="set-data">Set data</h3>
+<p><a href="https://brickset.com/">Brickset</a> is a fan-run catalog of LEGO sets going back to 1949. Its members tag each set with what is in it: <em>Lions</em>, <em>Fire Truck</em>, <em>Brick Built Tree</em>. I downloaded all 23,682 catalog entries available through the <a href="https://brickset.com/article/52664/api-version-3-documentation">Brickset API</a> on January 1, 2027 (Brickset’s own counts list 23,797). I kept the ordinary sets (no key rings, books, or bundles) released from 1970, when most sets begin to carry tags, to 2026, the last complete year. Sets without any tag were dropped, because a missing tag list means a set has not been described, not that it is empty. That left 14,513 sets and 8,981 distinct tags.</p>
+</section>
+<section id="taxonomic-assignment" class="level3">
+<h3 class="anchored" data-anchor-id="taxonomic-assignment">Taxonomic assignment</h3>
+<p>I reviewed the tag list by hand and kept the 162 tags that name a real organism, living or extinct. Each was assigned to the most precise taxon its name allows, with its kingdom, phylum, class, order, and family recorded where they apply: <em>Polar Bear</em> is a species, <em>Bear</em> a family, <em>Monkeys</em> only an order, and <em>Birds</em> a whole class. I excluded named characters (a tag for one particular cartoon dog says little about dogs), mythical creatures, and tags that turned out to mean something else (e.g., <em>Shell</em> as an oil company, <em>Toads</em> as residents of the Mushroom Kingdom in the Mario Brothers Universe). Three catch-all tags, such as <em>Brick Built Animals</em>, were counted as organisms but left out of comparisons among groups.</p>
+</section>
+<section id="measures" class="level3">
+<h3 class="anchored" data-anchor-id="measures">Measures</h3>
+<p>Tags record presence, not number: a set with one chicken and a set with a coop full of them each count once. I used two measures. The first is the share of sets carrying at least one organism tag. The second is the count of set-and-tag pairs in each taxonomic group, which I call organism tags for short, expressed as a share of all such pairs. Because the number of tags per set has changed over time, I also tracked organism tags as a share of all tags of any kind.</p>
+</section>
+<section id="comparison-with-species-richness-and-biomass" class="level3">
+<h3 class="anchored" data-anchor-id="comparison-with-species-richness-and-biomass">Comparison with species richness and biomass</h3>
+<p>For eight groups I compared the share of organism tags with two real-world benchmarks: the number of described species, from the <a href="https://www.catalogueoflife.org/">Catalogue of Life</a>, and global biomass in gigatons of carbon, from <span class="citation" data-cites="baron2018">Bar-On et al. (2018)</span>. Mammal biomass is the sum of wild mammals and livestock, without humans. The reptile value comes from that paper’s supplement, where the authors give it an uncertainty of two orders of magnitude. Amphibians are omitted because the authors could not make a reliable estimate. To compare domesticated and wild mammals, I classed the tags for dogs, cats, horses, donkeys, pigs, cows, sheep, goats, llamas, alpacas, hamsters, guinea pigs, and ferrets as domesticated.</p>
+<p>The analysis was done in R. This is a descriptive survey, and I report no statistical tests.</p>
+</section>
+</section>
+<section id="results-and-discussion" class="level2">
+<h2 class="anchored" data-anchor-id="results-and-discussion">Results and discussion</h2>
+<section id="the-headline-number-you-should-not-trust" class="level3">
+<h3 class="anchored" data-anchor-id="the-headline-number-you-should-not-trust">The headline number you should not trust</h3>
+<p>Of the sets analyzed, 35% carry at least one organism tag. Plot that share by year and it climbs steeply: about one set in nine in the 1970s, more than half in the 2020s. It is tempting to announce that LEGO has gone wild.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-effort" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Line chart from 1970 to 2026 with two lines. The share of sets with at least one organism tag rises from around 10 percent to around 55 percent. Organism tags as a share of all tags stays roughly flat, between about 5 and 12 percent.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-effort-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/index_files/figure-html/fig-effort-1.png" class="img-fluid figure-img" alt="Line chart from 1970 to 2026 with two lines. The share of sets with at least one organism tag rises from around 10 percent to around 55 percent. Organism tags as a share of all tags stays roughly flat, between about 5 and 12 percent." width="720">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-effort-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Two ways to measure the same thing. The share of sets with an organism tag has risen, but organisms make up about the same share of all tags as they did forty years ago.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>The second line in the chart is the reason not to. A typical set from the 1980s has 4.6 tags. A typical set from the 2020s has 17.1. Recent sets are bigger (the median set had 47 pieces in 1985 and 313 in 2025), so there is more in them to tag, and the people tagging them have become more thorough. Every kind of tag has become more common, and organisms have kept roughly the same share of the total throughout.</p>
+<p>So the data cannot tell me whether a child opening a box in 2025 meets more of the living world than a child did in 1985, or whether the 2025 box has simply been described in more detail. An ecologist would recognize the problem: it is what happens when you compare species lists from a weekend visit and a ten-year survey. What the data can support is a comparison that does not depend on how many tags there are: of the organisms that do get tagged, which ones are they?</p>
+</section>
+<section id="who-is-in-the-box" class="level3">
+<h3 class="anchored" data-anchor-id="who-is-in-the-box">Who is in the box</h3>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-top" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Horizontal bar chart of the twenty most common organism tags. Birds is first with nearly a thousand sets, followed by Dogs, Insects, Fish, Cats, and Horse. Nine of the twenty are mammals.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-top-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/index_files/figure-html/fig-top-1.png" class="img-fluid figure-img" alt="Horizontal bar chart of the twenty most common organism tags. Birds is first with nearly a thousand sets, followed by Dogs, Insects, Fish, Cats, and Horse. Nine of the twenty are mammals." width="720">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-top-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The twenty organism tags found on the most sets, 1970 to 2026. Two catch-all tags, <em>Brick Built Animals</em> and <em>Brick Built Tree</em>, are left out because they do not say which animal or tree.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Mammals account for 40% of all the organism tags I could place, and they get the fine print: 67 different tags spread across 30 families. Even within mammals the attention is lopsided. 45% of mammal tags belong to one order, the carnivores, and most of those are dogs and cats. Bats and rodents, which together make up well over half of the roughly 6,800 living and recently extinct mammal species <span class="citation" data-cites="burgin2025">(Burgin et al. 2025)</span>, are a sideshow.</p>
+<p>Insects, by contrast, get one tag for the whole class, plus a handful of specific ones such as <em>Bee</em> and <em>Ladybirds</em>. Arthropods are most of the animal species on Earth, and here they are 11% of the animal tags. Some groups have no tag at all. There is no tag for snakes, spiders, lizards, or butterflies, although LEGO has certainly made all four.</p>
+<p>Plants are the starkest case. The tags for them are <em>Brick Built Tree</em>, <em>Brick Built Plants</em>, and a few oddments such as <em>Cactus</em>, <em>Bamboo</em>, and <em>Christmas Tree</em>. A tagger can say that a set has a polar bear in it but cannot say that it has an oak. Fungi get a single tag, <em>Mushroom</em>.</p>
+<p>Here I have to be careful about who is doing the overlooking. Some of this is LEGO’s choice of what to mold, and some is the fan community’s choice of what is worth a tag. The tags are a record of what people noticed. That makes the plant result a small, unplanned demonstration of what <span class="citation" data-cites="wandersee1999">Wandersee and Schussler (1999)</span> called plant blindness: the plants are in the sets, and the people cataloging them looked and saw background.</p>
+</section>
+<section id="the-toy-box-against-the-real-thing" class="level3">
+<h3 class="anchored" data-anchor-id="the-toy-box-against-the-real-thing">The toy box against the real thing</h3>
+<p>How lopsided is that? It depends on what you think a fair toy box would look like. One candidate is a box that follows the number of species in each group. Another follows biomass: the sheer weight of living matter, which <span class="citation" data-cites="baron2018">Bar-On et al. (2018)</span> estimated for every major group of life. The chart below puts the LEGO tags next to both, for the eight groups where all three numbers exist.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-nature" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Three panels of horizontal bars for mammals, birds, plants, arthropods, fish, reptiles, mollusks, and fungi. In the LEGO tags panel mammals are largest at 43 percent, then birds at 18 percent and plants at 16 percent. In the described species panel arthropods are 62 percent and plants 19 percent, with mammals, birds, and reptiles each under 1 percent. In the biomass panel plants are 97 percent and every animal group is a fraction of a percent.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-nature-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/index_files/figure-html/fig-nature-1.png" class="img-fluid figure-img" alt="Three panels of horizontal bars for mammals, birds, plants, arthropods, fish, reptiles, mollusks, and fungi. In the LEGO tags panel mammals are largest at 43 percent, then birds at 18 percent and plants at 16 percent. In the described species panel arthropods are 62 percent and plants 19 percent, with mammals, birds, and reptiles each under 1 percent. In the biomass panel plants are 97 percent and every animal group is a fraction of a percent." width="720">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nature-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Eight groups measured three ways. Each panel adds up to 100% across the eight groups. Species counts are from the Catalogue of Life and biomass from <span class="citation" data-cites="baron2018">Bar-On et al. (2018)</span>. Mammal biomass includes livestock but not humans. The reptile figure is a rough one from the paper’s supplement, uncertain by a factor of a hundred, and covers living reptiles only. Amphibians are left out because the authors could not make a reliable estimate for them.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>By species, plants come out about even: 19% of the named species in these groups and 16% of the tags. The animals are where the species tally goes wrong. Arthropods are 62% of the species and 10% of the tags. Mammals are 0.42% of the species and 43% of the tags, which is an overrepresentation of about a hundredfold.</p>
+<p>By weight, almost nothing but plants should be in the box. Plants are 97% of the biomass of these eight groups. All the mammals on Earth apart from us, livestock included, come to 0.025%, and all the wild birds to 0.00036%. A LEGO world built to scale by mass would be a forest with some fungus in it, and you would need a magnifying glass to find the lion.</p>
+<p>Neither yardstick is a rule for how a toy box ought to be filled. They are reference points, and measured against either one the toy box leans the same way: toward the animals most like us.</p>
+</section>
+<section id="people-and-their-animals" class="level3">
+<h3 class="anchored" data-anchor-id="people-and-their-animals">People and their animals</h3>
+<p>There is one respect in which LEGO’s mammals look more like the real world than the species counts suggest. Most of the mammal biomass on Earth is not wild. In the estimates of <span class="citation" data-cites="baron2018">Bar-On et al. (2018)</span>, livestock outweigh all wild mammals combined by about 15 to 1, and humans outweigh them by about 8 to 1. Of every ton of mammal alive today, roughly 4% is a wild animal.</p>
+<p>The LEGO mammals lean in the same direction, though nowhere near as far. 46% of mammal tags are for domesticated animals: dogs, cats, horses, and the residents of the farm sets. (I counted rabbits as wild, since tags couldn’t differentiate between domesticated and wild.) And the most common mammal in LEGO is not in the tags at all. 62% of the sets I analyzed include at least one minifigure, which makes the minifigure more widespread than every tagged organism put together. The minifigure counts do not separate humans from humanoids such as robots, aliens, and mythical creatures, but the bulk of minifigures are human.</p>
+<p>So the LEGO world and the real one have this in common: both are run by one species of primate, which has filled its surroundings with the handful of animals it finds useful or good company.</p>
+</section>
+<section id="a-slow-diversification" class="level3">
+<h3 class="anchored" data-anchor-id="a-slow-diversification">A slow diversification</h3>
+<p>The mix of organisms is the one trend I am fairly willing to read, because it compares tags with other tags from the same years.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div id="fig-mix" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Stacked bar chart with one bar per decade from the 1970s to the 2020s. Mammals fall from 77 percent of organism tags in the 1970s to 31 percent in the 2020s. Invertebrates appear in the 1990s at 15 percent and stay between 11 and 18 percent. Plants and fungi grow from 3 percent to 26 percent.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/index_files/figure-html/fig-mix-1.png" class="img-fluid figure-img" alt="Stacked bar chart with one bar per decade from the 1970s to the 2020s. Mammals fall from 77 percent of organism tags in the 1970s to 31 percent in the 2020s. Invertebrates appear in the 1990s at 15 percent and stay between 11 and 18 percent. Plants and fungi grow from 3 percent to 26 percent." width="720">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Share of organism tags by group in each decade. The 2020s cover 2020 to 2026. Catch-all animal tags are left out.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>In the 1970s the LEGO biosphere was horses, dogs, a few farm animals, and some birds: more than three quarters mammal. By the 2020s mammals are under a third. Invertebrates arrive in force in the 1990s: crabs in 1994, insects in 1995, and scorpions in 1998. Frogs turn up in 1997 and never leave. Dinosaurs get their first tag in 1993, which will surprise nobody who remembers that year’s movies.</p>
+<p>The newest arrivals read like a list of animals the internet has recently fallen for: llamas and otters in 2020, red pandas and capybaras in 2021, and axolotls in 2022. The plant share grows fastest of all, helped by the adult-oriented Botanical Collection that began in 2021, though much of that growth reflects a bias in the tags, not a change in the sets. <em>Brick Built Plants</em> and <em>Grass</em> only appear as tags from 2012, but plant elements are far older than that. A 1958 pack called <a href="https://brickset.com/sets/230-2/Six-Trees-and-Bushes">Six Trees and Bushes</a> carries a single tag, <em>Accessory</em>. Many later sets include molded plant parts, such as a small <a href="https://brickset.com/parts/design-6064">bush</a> that serves as a clump of grass, or the leaves and trunk of a palm. These appear in a set’s part list, but they are often only visible on close inspection of the set, and they were rarely tagged. The rise of plants in the chart is therefore best read as a rise in the plants that taggers recorded.</p>
+</section>
+<section id="what-this-can-and-cannot-say" class="level3">
+<h3 class="anchored" data-anchor-id="what-this-can-and-cannot-say">What this can and cannot say</h3>
+<p>It can say that, as cataloged by its most devoted fans, LEGO’s living world is a mammal’s world that has been slowly letting other things in, and that plants remain a single undifferentiated green.</p>
+<p>It cannot say how many animals are in a set, whether children notice them, or whether the rise in wildlife is real or an effect of better record keeping. The next step is to stop relying on what people chose to tag and count the parts themselves. Brickset and other fan-run databases such as Rebrickable publish full part inventories, in which a molded lion is a lion, and a bush is a bush, whether or not anyone thought it worth mentioning.</p>
+<p>Part lists bring the opposite problem, though. A part records what a piece was molded as, not what it stands for in the finished model, and LEGO designers reuse pieces freely. Frog elements have been used to build plants, plant elements have been used as kelp, and a flower element famously serves as the anus of the <a href="https://www.lego.com/en-us/product/majestic-tiger-31129">Majestic Tiger</a>. Tags capture what people saw in a set and part lists capture what went into it, and neither is a complete census on its own. Combining the two is a post for another day.</p>
+</section>
+</section>
+<section id="data-and-code-availability" class="level2">
+<h2 class="anchored" data-anchor-id="data-and-code-availability">Data and code availability</h2>
+<p>The scripts that download and summarize the data, the table that maps each tag to a taxon, the reference numbers for species and biomass, and the summary tables behind the figures are in <a href="https://github.com/bmaitner/doctor_recommended_toys/tree/main/posts/2027-01-01-lego-biodiversity">this post’s folder</a> in the blog’s repository. Brickset’s raw data is not redistributed there; the download script will fetch it for anyone with a free API key. If you think a tag has been put in the wrong branch of the tree, the mapping table is the place to look, and corrections are welcome.</p>
+<p>LEGO is a trademark of the LEGO Group, which has no connection to this blog.</p>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-ballouard2011" class="csl-entry">
+Ballouard, Jean-Marie, François Brischoux, and Xavier Bonnet. 2011. <span>“Children Prioritize Virtual Exotic Biodiversity over Local Biodiversity.”</span> <em>PLoS ONE</em> 6 (8): e23152. <a href="https://doi.org/10.1371/journal.pone.0023152">https://doi.org/10.1371/journal.pone.0023152</a>.
+</div>
+<div id="ref-baron2018" class="csl-entry">
+Bar-On, Yinon M., Rob Phillips, and Ron Milo. 2018. <span>“The Biomass Distribution on <span>Earth</span>.”</span> <em>Proceedings of the National Academy of Sciences</em> 115 (25): 6506–11. <a href="https://doi.org/10.1073/pnas.1711842115">https://doi.org/10.1073/pnas.1711842115</a>.
+</div>
+<div id="ref-burgin2025" class="csl-entry">
+Burgin, Connor J., Jelle S. Zijlstra, Madeleine A. Becker, et al. 2025. <span>“How Many Mammal Species Are There Now? <span>Updates</span> and Trends in Taxonomic, Nomenclatural, and Geographic Knowledge.”</span> <em>Journal of Mammalogy</em> 106 (5): 1082–117. <a href="https://doi.org/10.1093/jmammal/gyaf047">https://doi.org/10.1093/jmammal/gyaf047</a>.
+</div>
+<div id="ref-eisenhauer2019" class="csl-entry">
+Eisenhauer, Nico, Aletta Bonn, and Carlos A. Guerra. 2019. <span>“Recognizing the Quiet Extinction of Invertebrates.”</span> <em>Nature Communications</em> 10 (1): 50. <a href="https://doi.org/10.1038/s41467-018-07916-1">https://doi.org/10.1038/s41467-018-07916-1</a>.
+</div>
+<div id="ref-hooykaas2022" class="csl-entry">
+Hooykaas, Michiel Jan Dirk, Marloes Gertrudis Holierhoek, Joris Sebastiaan Westerveld, Menno Schilthuizen, and Ionica Smeets. 2022. <span>“Animal Biodiversity and Specificity in Children’s Picture Books.”</span> <em>Public Understanding of Science</em> 31 (5): 671–88. <a href="https://doi.org/10.1177/09636625221089811">https://doi.org/10.1177/09636625221089811</a>.
+</div>
+<div id="ref-mouquet2026" class="csl-entry">
+Mouquet, Nicolas, Nathalie Blanc, Thierry Brassac, Nicolas Casajus, and Anne-Sophie Tribot. 2026. <span>“Too Cute to Be Wild: What Teddy Bears Reveal about Our Disconnection from Nature.”</span> <em>BioScience</em> 76 (3): 203–6. <a href="https://doi.org/10.1093/biosci/biaf146">https://doi.org/10.1093/biosci/biaf146</a>.
+</div>
+<div id="ref-troudet2017" class="csl-entry">
+Troudet, Julien, Philippe Grandcolas, Amandine Blin, Régine Vignes-Lebbe, and Frédéric Legendre. 2017. <span>“Taxonomic Bias in Biodiversity Data and Societal Preferences.”</span> <em>Scientific Reports</em> 7 (1): 9132. <a href="https://doi.org/10.1038/s41598-017-09084-6">https://doi.org/10.1038/s41598-017-09084-6</a>.
+</div>
+<div id="ref-wandersee1999" class="csl-entry">
+Wandersee, James H., and Elisabeth E. Schussler. 1999. <span>“Preventing Plant Blindness.”</span> <em>The American Biology Teacher</em> 61 (2): 82–86. <a href="https://doi.org/10.2307/4450624">https://doi.org/10.2307/4450624</a>.
+</div>
+</div></section></div> ]]></description>
+  <category>ecology</category>
+  <category>biodiversity</category>
+  <category>lego</category>
+  <category>building sets</category>
+  <guid>https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+  <media:content url="https://doctorrecommendedtoys.com/posts/2027-01-01-lego-biodiversity/preview.png" medium="image" type="image/png" height="88" width="144"/>
+</item>
+<item>
   <title>Welcome to Doctor Recommended Toys</title>
   <dc:creator>Brian Maitner</dc:creator>
   <link>https://doctorrecommendedtoys.com/posts/2027-01-01-welcome/</link>
