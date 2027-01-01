@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Doctor Recommended Toys</title>
+<link>https://bmaitner.github.io/doctor_recommended_toys/</link>
+<atom:link href="https://bmaitner.github.io/doctor_recommended_toys/index.xml" rel="self" type="application/rss+xml"/>
+<description>Toys, action figures and play, seen through the lens of each author&#39;s research.</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome to Doctor Recommended Toys</title>
+  <dc:creator>Brian Maitner</dc:creator>
+  <link>https://bmaitner.github.io/doctor_recommended_toys/posts/2027-01-01-welcome/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This is a blog where academics write about toys, action figures and play. The doctors in the name are the original kind: scholars, who held the title long before physicians borrowed it.</p>
+<section id="why-toys" class="level2">
+<h2 class="anchored" data-anchor-id="why-toys">Why toys</h2>
+<p>Toys are some of the first models of the world that people handle. A bag of plastic animals makes choices about which species are worth knowing. A playset decides what a forest, a farm or a city contains. Those choices are worth a closer look, and researchers are well placed to take one.</p>
+</section>
+<section id="whats-coming" class="level2">
+<h2 class="anchored" data-anchor-id="whats-coming">What’s coming</h2>
+<p>I’m an ecologist, so my own posts will lean that way. Two I have planned:</p>
+<ul>
+<li>How biodiversity is represented in toys, and which parts of the tree of life get left out of the toy box.</li>
+<li>Whether botanical building sets are doing anything about “plant blindness”, the tendency to overlook plants that <span class="citation" data-cites="wandersee1999">Wandersee and Schussler (1999)</span> named.</li>
+</ul>
+</section>
+<section id="write-for-us" class="level2">
+<h2 class="anchored" data-anchor-id="write-for-us">Write for us</h2>
+<p>The blog is meant to have many voices. If you do research in any field and have something to say about a toy, see <a href="../../contribute.html">Write for us</a>. Posts are written in Markdown and submitted through GitHub, and you can do the whole thing in a web browser.</p>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-wandersee1999" class="csl-entry">
+Wandersee, James H., and Elisabeth E. Schussler. 1999. <span>“Preventing Plant Blindness.”</span> <em>The American Biology Teacher</em> 61 (2): 82–86. <a href="https://doi.org/10.2307/4450624">https://doi.org/10.2307/4450624</a>.
+</div>
+</div></section></div> ]]></description>
+  <category>announcements</category>
+  <guid>https://bmaitner.github.io/doctor_recommended_toys/posts/2027-01-01-welcome/</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

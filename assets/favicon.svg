@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- An alphabet block with a D on it -->
+  <rect x="10" y="10" width="50" height="50" rx="9" fill="#e3262b"/>
+  <rect x="4" y="4" width="50" height="50" rx="9" fill="#ffd91a" stroke="#111111" stroke-width="4"/>
+  <path d="M20 15h9c9 0 15 5.500 15 14s-6 14-15 14h-9z M27 21.500v15h2c5 0 8-2.800 8-7.500s-3-7.500-8-7.500z" fill="#111111" fill-rule="evenodd"/>
+</svg>

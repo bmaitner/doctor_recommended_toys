@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "posts/2027-01-01-welcome/index.html",
+    "href": "posts/2027-01-01-welcome/index.html",
+    "title": "Welcome to Doctor Recommended Toys",
+    "section": "",
+    "text": "This is a blog where academics write about toys, action figures and play. The doctors in the name are the original kind: scholars, who held the title long before physicians borrowed it."
+  },
+  {
+    "objectID": "posts/2027-01-01-welcome/index.html#why-toys",
+    "href": "posts/2027-01-01-welcome/index.html#why-toys",
+    "title": "Welcome to Doctor Recommended Toys",
+    "section": "Why toys",
+    "text": "Why toys\nToys are some of the first models of the world that people handle. A bag of plastic animals makes choices about which species are worth knowing. A playset decides what a forest, a farm or a city contains. Those choices are worth a closer look, and researchers are well placed to take one."
+  },
+  {
+    "objectID": "posts/2027-01-01-welcome/index.html#whats-coming",
+    "href": "posts/2027-01-01-welcome/index.html#whats-coming",
+    "title": "Welcome to Doctor Recommended Toys",
+    "section": "What’s coming",
+    "text": "What’s coming\nI’m an ecologist, so my own posts will lean that way. Two I have planned:\n\nHow biodiversity is represented in toys, and which parts of the tree of life get left out of the toy box.\nWhether botanical building sets are doing anything about “plant blindness”, the tendency to overlook plants that Wandersee and Schussler (1999) named."
+  },
+  {
+    "objectID": "posts/2027-01-01-welcome/index.html#write-for-us",
+    "href": "posts/2027-01-01-welcome/index.html#write-for-us",
+    "title": "Welcome to Doctor Recommended Toys",
+    "section": "Write for us",
+    "text": "Write for us\nThe blog is meant to have many voices. If you do research in any field and have something to say about a toy, see Write for us. Posts are written in Markdown and submitted through GitHub, and you can do the whole thing in a web browser."
+  },
+  {
+    "objectID": "contribute.html",
+    "href": "contribute.html",
+    "title": "Write for us",
+    "section": "",
+    "text": "Doctor Recommended Toys publishes posts by academics about toys, action figures and play. If you do research in any field and have something to say about a toy, we’d like to read it.\nPosts are plain Markdown files in a GitHub repository. You can write and submit one entirely in your web browser; you don’t need to install anything."
+  },
+  {
+    "objectID": "contribute.html#what-makes-a-good-post",
+    "href": "contribute.html#what-makes-a-good-post",
+    "title": "Write for us",
+    "section": "What makes a good post",
+    "text": "What makes a good post\n\nA toy and a lens. Pick a toy, a toy line or a way of playing, and look at it through what you study.\nWritten for curious non-specialists. Explain jargon. Around 600 to 1,500 words is typical, but there’s no hard limit.\nSourced. Cite the claims a colleague would ask about. Citations work the way they do in R Markdown (see below).\nYour own. Use your own photos, or images whose licence allows reuse, and credit them in the caption.\n\nNot sure whether an idea fits? Open an issue and describe it in a sentence or two before you write."
+  },
+  {
+    "objectID": "contribute.html#submit-a-post-from-your-browser",
+    "href": "contribute.html#submit-a-post-from-your-browser",
+    "title": "Write for us",
+    "section": "Submit a post from your browser",
+    "text": "Submit a post from your browser\nYou need a free GitHub account.\n\nOpen the post template, click Raw, and copy everything.\nGo to the posts folder and choose Add file &gt; Create new file. GitHub will offer to fork the repository, which gives you your own copy to work in. Accept.\nIn the file name box, type a folder name and then index.md, like this:\n2027-03-14-plastic-dinosaurs/index.md\nUse today’s date and a few words from your title, in lower case with hyphens. Typing the / creates the folder.\nPaste the template, fill in the header at the top, and write your post underneath. The Preview tab shows roughly how it will look.\nClick Commit changes, then Propose changes, then Create pull request. Fill in the short checklist.\n\nThat’s it. An editor will read your post and may suggest changes as comments on the pull request. Once it’s merged, the site rebuilds and your post is live within a few minutes.\n\nAdding images\nAfter step 5 you have a branch in your fork. Open your post’s folder there, choose Add file &gt; Upload files, and add your images. Refer to them by file name:\n![A bag of plastic animals sorted by continent. Photo: your name.](animals.jpg){fig-alt=\"Plastic animals in rows on a table\"}\nKeep images under about 1 MB each. Always write fig-alt text for readers who use screen readers. To show an image next to your post in the list on the home page, set image: in the header.\n\n\nAdding citations\nPut a BibTeX file called references.bib in your post’s folder (most reference managers and Google Scholar will export one), and keep bibliography: references.bib in the header. Then cite with @key:\nThe term was coined by @wandersee1999. Children see far more toy animals than toy plants [@wandersee1999, p. 82].\nThe reference list is added to the end of your post automatically."
+  },
+  {
+    "objectID": "contribute.html#the-post-header",
+    "href": "contribute.html#the-post-header",
+    "title": "Write for us",
+    "section": "The post header",
+    "text": "The post header\nThe block between the --- lines at the top of the template tells the site about your post.\n\n\n\n\n\n\n\nField\nWhat to put\n\n\n\n\ntitle\nYour headline.\n\n\ndescription\nOne or two sentences. Shown in the post list and in link previews.\n\n\nauthor\nYour name, affiliation and, if you like, a link and ORCID. Add a second - name: block for a co-author.\n\n\ndate\nThe date you submit, as YYYY-MM-DD. The editor may update it on publication.\n\n\ncategories\nTwo to four, in lower case. Check the home page and reuse existing ones where you can.\n\n\nimage\nOptional. File name of an image in your post’s folder.\n\n\nbibliography\nDelete this line if you have no citations."
+  },
+  {
+    "objectID": "contribute.html#disclosure",
+    "href": "contribute.html#disclosure",
+    "title": "Write for us",
+    "section": "Disclosure",
+    "text": "Disclosure\nSay so in the post if you were given the toy for free, have a financial relationship with its maker, or are using affiliate links. A line at the end is enough."
+  },
+  {
+    "objectID": "contribute.html#working-on-your-own-computer",
+    "href": "contribute.html#working-on-your-own-computer",
+    "title": "Write for us",
+    "section": "Working on your own computer",
+    "text": "Working on your own computer\nIf you prefer RStudio, VS Code or Positron, install Quarto, clone your fork, and run quarto preview in the project folder to see the site as you write.\nPosts can include R or Python code: name the file index.qmd instead of index.md. The site’s build server has neither language installed, so render the post on your own machine and include the _freeze folder that Quarto creates in your pull request. The saved results are then reused when the site is built."
+  },
+  {
+    "objectID": "contribute.html#what-happens-to-your-pull-request",
+    "href": "contribute.html#what-happens-to-your-pull-request",
+    "title": "Write for us",
+    "section": "What happens to your pull request",
+    "text": "What happens to your pull request\n\nA check builds the whole site with your post in it. If it fails, the message usually points to a typo in the header; an editor will help. The first time you contribute, an editor has to approve the check before it runs.\nThe built site is attached to the check as a download called site-preview, if you want to look at the finished page.\nAn editor reviews for clarity, sourcing and fit. Your argument and your voice stay yours."
+  },
+  {
+    "objectID": "contribute.html#fixing-something-in-an-existing-post",
+    "href": "contribute.html#fixing-something-in-an-existing-post",
+    "title": "Write for us",
+    "section": "Fixing something in an existing post",
+    "text": "Fixing something in an existing post\nEvery page has an Edit this page link. It opens the file on GitHub, where you can make the change and propose it the same way."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Doctor Recommended Toys is a blog where academics write about toys, action figures and play. Each post looks at a toy through the lens of the author’s own field."
+  },
+  {
+    "objectID": "about.html#what-this-is",
+    "href": "about.html#what-this-is",
+    "title": "About",
+    "section": "",
+    "text": "Doctor Recommended Toys is a blog where academics write about toys, action figures and play. Each post looks at a toy through the lens of the author’s own field."
+  },
+  {
+    "objectID": "about.html#who-writes-it",
+    "href": "about.html#who-writes-it",
+    "title": "About",
+    "section": "Who writes it",
+    "text": "Who writes it\nThe blog was started by Brian Maitner, an ecologist at the University of South Florida St. Petersburg. Posts come from researchers in any discipline, and each post is signed by its author.\nIf you hold or are working towards a research degree, or do research for a living, you’re welcome to write for us."
+  },
+  {
+    "objectID": "about.html#about-the-name",
+    "href": "about.html#about-the-name",
+    "title": "About",
+    "section": "About the name",
+    "text": "About the name\n“Doctor” comes from the Latin docere, to teach. It was a title for scholars licensed to teach in the medieval universities long before it became the everyday word for a physician. The doctors here are the original kind.\nSo the recommendations are scholarly ones. Posts aren’t medical or safety advice, and writing about a toy isn’t an endorsement of it. Opinions belong to each post’s author, not to their employer."
+  },
+  {
+    "objectID": "about.html#corrections",
+    "href": "about.html#corrections",
+    "title": "About",
+    "section": "Corrections",
+    "text": "Corrections\nSpotted a mistake? Use the “Report an issue” link on any page, or open an issue on GitHub."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Doctor Recommended Toys",
+    "section": "",
+    "text": "Do research and have something to say about a toy? Write for us.\n\n\n\n\n\n\n\n\n  \n    NEW!\n    \n      \n      \n      \n        \n        \n          \n            \n            \n            \n            \n            \n            \n          \n          \n          \n        \n        \n      \n      Welcome to Doctor Recommended Toys\n      What this blog is for, what's coming, and how to write for it.\n      Brian Maitner · January 1, 2027\n      \n        announcements\n      \n    \n  \n\n\nNo matching items"
+  }
+]
