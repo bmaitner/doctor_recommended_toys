@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Doctor Recommended Toys</title>
-<link>https://bmaitner.github.io/doctor_recommended_toys/</link>
-<atom:link href="https://bmaitner.github.io/doctor_recommended_toys/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://doctorrecommendedtoys.com/</link>
+<atom:link href="https://doctorrecommendedtoys.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>Toys, action figures and play, seen through the lens of each author&#39;s research.</description>
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Welcome to Doctor Recommended Toys</title>
   <dc:creator>Brian Maitner</dc:creator>
-  <link>https://bmaitner.github.io/doctor_recommended_toys/posts/2027-01-01-welcome/</link>
+  <link>https://doctorrecommendedtoys.com/posts/2027-01-01-welcome/</link>
   <description><![CDATA[ 
 
 
@@ -48,7 +48,7 @@ Wandersee, James H., and Elisabeth E. Schussler. 1999. <span>“Preventing Plant
 </div>
 </div></section></div> ]]></description>
   <category>announcements</category>
-  <guid>https://bmaitner.github.io/doctor_recommended_toys/posts/2027-01-01-welcome/</guid>
+  <guid>https://doctorrecommendedtoys.com/posts/2027-01-01-welcome/</guid>
   <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
 </item>
 </channel>
