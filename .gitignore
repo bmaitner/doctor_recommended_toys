@@ -15,3 +15,9 @@ _mockups/
 # Working notes, not for the public repo
 HANDOFF.md
 dr-toys-starter-site.zip
+
+# API keys
+.Renviron
+
+# Raw data pulled from third-party APIs; not ours to republish
+posts/**/data-raw/

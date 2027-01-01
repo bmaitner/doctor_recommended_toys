@@ -1,0 +1,272 @@
+---
+title: "A census of the LEGO tree of life"
+description: "Fifty-seven years of LEGO sets, tagged by fans and sorted by an ecologist: which parts of the tree of life make it into the box, and which get left out."
+author:
+  - name: Brian Maitner
+    affiliation: University of South Florida St. Petersburg
+    url: https://bmaitner.github.io/
+    orcid: 0000-0002-2118-9880
+date: 2027-01-01
+categories: [ecology, biodiversity, lego, building sets]
+image: preview.png
+bibliography: references.bib
+toc-depth: 3
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+
+yearly   <- read.csv("data/yearly.csv")
+groups   <- read.csv("data/yearly_groups.csv")
+tag_sum  <- read.csv("data/tag_summary.csv")
+overall  <- read.csv("data/overall.csv")
+
+# Five broad categories, in a fixed order with fixed colors, used in every figure.
+broad_levels <- c("Mammals", "Birds", "Other vertebrates", "Invertebrates", "Plants and fungi")
+broad_cols <- setNames(c("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"), broad_levels)
+to_broad <- function(group) {
+  factor(case_when(
+    group == "Mammals" ~ "Mammals",
+    group == "Birds" ~ "Birds",
+    group %in% c("Reptiles", "Amphibians", "Fishes", "Dinosaurs and other extinct reptiles") ~ "Other vertebrates",
+    group %in% c("Arthropods", "Molluscs", "Other invertebrates") ~ "Invertebrates",
+    group %in% c("Plants", "Fungi") ~ "Plants and fungi"
+  ), levels = broad_levels)
+}
+
+ink <- "#191919"; ink2 <- "#666666"
+theme_post <- theme_minimal(base_size = 13) +
+  theme(
+    text = element_text(colour = ink),
+    axis.text = element_text(colour = ink2),
+    axis.title = element_text(colour = ink2, size = 11),
+    panel.grid.minor = element_blank(),
+    panel.grid.major.x = element_blank(),
+    panel.grid.major.y = element_line(colour = "#e8e8e8", linewidth = 0.4),
+    plot.title = element_text(face = "bold", size = 14),
+    plot.subtitle = element_text(colour = ink2, size = 11, margin = margin(b = 10)),
+    plot.title.position = "plot",
+    legend.position = "top", legend.justification = "left",
+    legend.title = element_blank(), legend.key.size = unit(10, "pt"),
+    legend.margin = margin(0, 0, 0, 0)
+  )
+theme_set(theme_post)
+
+pct <- function(x, digits = 0) paste0(round(100 * x, digits), "%")
+big <- function(x) format(x, big.mark = ",")
+
+named <- filter(tag_sum, sets > 0, group != "Unspecified animals")
+occ <- named |> mutate(broad = to_broad(group)) |> count(broad, wt = sets, name = "occ")
+share <- function(b) pct(occ$occ[occ$broad == b] / sum(occ$occ))
+mammal_tags <- filter(named, group == "Mammals")
+carnivora <- sum(mammal_tags$sets[mammal_tags$order == "Carnivora"], na.rm = TRUE) / sum(mammal_tags$sets)
+```
+
+## Abstract
+
+Toys are among the first models of the living world that children handle, but it is unclear how evenly they represent the tree of life. I used fan-contributed tags from the Brickset catalog to survey the organisms in `r big(overall$sets_analysed)` LEGO sets released from 1970 to 2026, assigning each of `r overall$organism_tags` organism tags to the most precise taxon its name allows. Mammals account for `r share("Mammals")` of organism tags, compared with less than 1% of described species and a still smaller share of global biomass, while arthropods and plants are underrepresented and named only coarsely. Mammals' share of organism tags fell from 77% in the 1970s to 31% in the 2020s as other groups were added. The proportion of sets with any organism tag rose over the same period, but so did the number of tags per set, so tags alone cannot show whether LEGO sets have become richer in wildlife.
+
+## Introduction
+
+People play favorites with the living world. A few kinds of organisms, mostly large animals with backbones, get most of the attention, and the rest of the tree of life gets little. The unevenness shows up in science as well as in everyday life. Records of where species occur are heavily skewed toward a few groups, and the skew tracks public interest more closely than it tracks research effort [@troudet2017] or ecological importance [@eisenhauer2019]. Plants in particular tend to be overlooked, a habit that @wandersee1999 named plant blindness.
+
+These preferences have to come from somewhere, and toys are a plausible place to look. A toy animal is one of the first curated versions of nature a child handles, and early representations of this kind may shape how children later think about animals [@mouquet2026]. A toy line also makes choices about which organisms are worth making and which can be left as scenery. Other media made for children make similar choices. Animals in award-winning picture books are mostly vertebrates, and mammals in particular [@hooykaas2022], and the animals that schoolchildren know and want to protect are largely the few exotic, charismatic species that dominate the internet [@ballouard2011]. If toys repeat the biases of the adults who design and buy them, they may help pass those biases on. Whether they do is an empirical question, and one that can be answered by counting.
+
+In the [welcome post](../2027-01-01-welcome/index.md) I promised a look at which parts of the tree of life get left out of the toy box. Here I make a first attempt, using LEGO because its sets are unusually well documented. I ask three questions:
+
+1. Which groups of organisms appear in LEGO sets, and at what taxonomic resolution are they named?
+2. How does that mix compare with the real world, measured by number of species and by biomass?
+3. Has the representation of organisms changed since 1970?
+
+## Methods
+
+### Set data
+
+[Brickset](https://brickset.com/) is a fan-run catalog of LEGO sets going back to 1949. Its members tag each set with what is in it: *Lions*, *Fire Truck*, *Brick Built Tree*. I downloaded all `r big(overall$sets_in_database)` catalog entries available through the [Brickset API](https://brickset.com/article/52664/api-version-3-documentation) on January 1, 2027 (Brickset's own counts list `r big(23797)`). I kept the ordinary sets (no key rings, books, or bundles) released from 1970, when most sets begin to carry tags, to 2026, the last complete year. Sets without any tag were dropped, because a missing tag list means a set has not been described, not that it is empty. That left `r big(overall$sets_analysed)` sets and `r big(overall$distinct_tags)` distinct tags.
+
+### Taxonomic assignment
+
+I reviewed the tag list by hand and kept the `r overall$organism_tags` tags that name a real organism, living or extinct. Each was assigned to the most precise taxon its name allows, with its kingdom, phylum, class, order, and family recorded where they apply: *Polar Bear* is a species, *Bear* a family, *Monkeys* only an order, and *Birds* a whole class. I excluded named characters (a tag for one particular cartoon dog says little about dogs), mythical creatures, and tags that turned out to mean something else (e.g., *Shell* as an oil company, *Toads* as residents of the Mushroom Kingdom in the Mario Brothers Universe). Three catch-all tags, such as *Brick Built Animals*, were counted as organisms but left out of comparisons among groups.
+
+### Measures
+
+Tags record presence, not number: a set with one chicken and a set with a coop full of them each count once. I used two measures. The first is the share of sets carrying at least one organism tag. The second is the count of set-and-tag pairs in each taxonomic group, which I call organism tags for short, expressed as a share of all such pairs. Because the number of tags per set has changed over time, I also tracked organism tags as a share of all tags of any kind.
+
+### Comparison with species richness and biomass
+
+For eight groups I compared the share of organism tags with two real-world benchmarks: the number of described species, from the [Catalogue of Life](https://www.catalogueoflife.org/), and global biomass in gigatons of carbon, from @baron2018. Mammal biomass is the sum of wild mammals and livestock, without humans. The reptile value comes from that paper's supplement, where the authors give it an uncertainty of two orders of magnitude. Amphibians are omitted because the authors could not make a reliable estimate. To compare domesticated and wild mammals, I classed the tags for dogs, cats, horses, donkeys, pigs, cows, sheep, goats, llamas, alpacas, hamsters, guinea pigs, and ferrets as domesticated.
+
+The analysis was done in R. This is a descriptive survey, and I report no statistical tests.
+
+## Results and discussion
+
+### The headline number you should not trust
+
+Of the sets analyzed, `r pct(overall$sets_any_organism / overall$sets_analysed)` carry at least one organism tag. Plot that share by year and it climbs steeply: about one set in nine in the 1970s, more than half in the 2020s. It is tempting to announce that LEGO has gone wild.
+
+```{r fig-effort}
+#| fig-cap: "Two ways to measure the same thing. The share of sets with an organism tag has risen, but organisms make up about the same share of all tags as they did forty years ago."
+#| fig-alt: "Line chart from 1970 to 2026 with two lines. The share of sets with at least one organism tag rises from around 10 percent to around 55 percent. Organism tags as a share of all tags stays roughly flat, between about 5 and 12 percent."
+#| fig-width: 7.5
+#| fig-height: 4.2
+eff <- yearly |>
+  transmute(year,
+            `Sets with at least one organism tag` = any_organism / sets,
+            `Organism tags as a share of all tags` = organism_tags / tags) |>
+  pivot_longer(-year)
+ends <- filter(eff, year == max(year))
+ggplot(eff, aes(year, value, colour = name)) +
+  geom_line(linewidth = 0.9) +
+  geom_text(data = ends, aes(label = c("Sets with an\norganism tag", "Organism tags,\nshare of all tags")),
+            hjust = 0, nudge_x = 0.8, size = 3.6, colour = ink, lineheight = 0.95) +
+  scale_colour_manual(values = c("#f47230", "#257de0")) +
+  scale_y_continuous(labels = scales::label_percent(), limits = c(0, NA), expand = expansion(mult = c(0, 0.05))) +
+  scale_x_continuous(breaks = seq(1970, 2020, 10), expand = expansion(mult = c(0.01, 0.28))) +
+  labs(x = NULL, y = NULL, title = "More wildlife, or more tagging?") +
+  theme(legend.position = "none")
+```
+
+The second line in the chart is the reason not to. A typical set from the 1980s has `r round(sum(yearly$tags[yearly$year %in% 1980:1989]) / sum(yearly$sets[yearly$year %in% 1980:1989]), 1)` tags. A typical set from the 2020s has `r round(sum(yearly$tags[yearly$year >= 2020]) / sum(yearly$sets[yearly$year >= 2020]), 1)`. Recent sets are bigger (the median set had `r yearly$median_pieces[yearly$year == 1985]` pieces in 1985 and `r yearly$median_pieces[yearly$year == 2025]` in 2025), so there is more in them to tag, and the people tagging them have become more thorough. Every kind of tag has become more common, and organisms have kept roughly the same share of the total throughout.
+
+So the data cannot tell me whether a child opening a box in 2025 meets more of the living world than a child did in 1985, or whether the 2025 box has simply been described in more detail. An ecologist would recognize the problem: it is what happens when you compare species lists from a weekend visit and a ten-year survey. What the data can support is a comparison that does not depend on how many tags there are: of the organisms that do get tagged, which ones are they?
+
+### Who is in the box
+
+```{r fig-top}
+#| fig-cap: "The twenty organism tags found on the most sets, 1970 to 2026. Two catch-all tags, *Brick Built Animals* and *Brick Built Tree*, are left out because they do not say which animal or tree."
+#| fig-alt: "Horizontal bar chart of the twenty most common organism tags. Birds is first with nearly a thousand sets, followed by Dogs, Insects, Fish, Cats, and Horse. Nine of the twenty are mammals."
+#| fig-width: 7.5
+#| fig-height: 6
+top <- named |>
+  filter(!tag %in% c("Brick Built Tree", "Brick Built Plants")) |>
+  slice_max(sets, n = 20) |>
+  mutate(broad = to_broad(group),
+         label = recode(tag, Lagomorphs = "Rabbits and hares", `Alligators And Crocodiles` = "Alligators and crocodiles"),
+         label = reorder(label, sets))
+ggplot(top, aes(sets, label, fill = broad)) +
+  geom_col(width = 0.7) +
+  geom_text(aes(label = sets), hjust = 0, nudge_x = 8, size = 3.4, colour = ink2) +
+  scale_fill_manual(values = broad_cols, drop = FALSE) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.08))) +
+  labs(x = "Sets carrying the tag", y = NULL, title = "The usual suspects") +
+  theme(panel.grid.major.y = element_blank(),
+        panel.grid.major.x = element_line(colour = "#e8e8e8", linewidth = 0.4),
+        axis.text.y = element_text(colour = ink))
+```
+
+Mammals account for `r share("Mammals")` of all the organism tags I could place, and they get the fine print: `r nrow(mammal_tags)` different tags spread across `r n_distinct(mammal_tags$family, na.rm = TRUE)` families. Even within mammals the attention is lopsided. `r pct(carnivora)` of mammal tags belong to one order, the carnivores, and most of those are dogs and cats. Bats and rodents, which together make up well over half of the roughly 6,800 living and recently extinct mammal species [@burgin2025], are a sideshow.
+
+Insects, by contrast, get one tag for the whole class, plus a handful of specific ones such as *Bee* and *Ladybirds*. Arthropods are most of the animal species on Earth, and here they are `r pct(sum(named$sets[named$group == "Arthropods"]) / sum(named$sets[named$kingdom == "Animalia"]))` of the animal tags. Some groups have no tag at all. There is no tag for snakes, spiders, lizards, or butterflies, although LEGO has certainly made all four.
+
+Plants are the starkest case. The tags for them are *Brick Built Tree*, *Brick Built Plants*, and a few oddments such as *Cactus*, *Bamboo*, and *Christmas Tree*. A tagger can say that a set has a polar bear in it but cannot say that it has an oak. Fungi get a single tag, *Mushroom*.
+
+Here I have to be careful about who is doing the overlooking. Some of this is LEGO's choice of what to mold, and some is the fan community's choice of what is worth a tag. The tags are a record of what people noticed. That makes the plant result a small, unplanned demonstration of what @wandersee1999 called plant blindness: the plants are in the sets, and the people cataloging them looked and saw background.
+
+### The toy box against the real thing
+
+How lopsided is that? It depends on what you think a fair toy box would look like. One candidate is a box that follows the number of species in each group. Another follows biomass: the sheer weight of living matter, which @baron2018 estimated for every major group of life. The chart below puts the LEGO tags next to both, for the eight groups where all three numbers exist.
+
+```{r fig-nature}
+#| fig-cap: "Eight groups measured three ways. Each panel adds up to 100% across the eight groups. Species counts are from the Catalogue of Life and biomass from @baron2018. Mammal biomass includes livestock but not humans. The reptile figure is a rough one from the paper's supplement, uncertain by a factor of a hundred, and covers living reptiles only. Amphibians are left out because the authors could not make a reliable estimate for them."
+#| fig-alt: "Three panels of horizontal bars for mammals, birds, plants, arthropods, fish, reptiles, mollusks, and fungi. In the LEGO tags panel mammals are largest at 43 percent, then birds at 18 percent and plants at 16 percent. In the described species panel arthropods are 62 percent and plants 19 percent, with mammals, birds, and reptiles each under 1 percent. In the biomass panel plants are 97 percent and every animal group is a fraction of a percent."
+#| fig-width: 7.5
+#| fig-height: 4.9
+nature <- read.csv("data/nature_reference.csv")
+lego_occ <- named |> count(group, wt = sets, name = "lego")
+three <- nature |>
+  left_join(lego_occ, by = c("lego_groups" = "group")) |>
+  transmute(group,
+            `LEGO tags` = lego / sum(lego),
+            `Described species` = described_species / sum(described_species),
+            `Biomass` = biomass_gtc / sum(biomass_gtc))
+lab_pct <- function(p) ifelse(p >= 0.095, paste0(round(100 * p), "%"),
+                              paste0(format(signif(100 * p, 2), scientific = FALSE, drop0trailing = TRUE, trim = TRUE), "%"))
+lab_pct <- Vectorize(lab_pct)
+three_long <- three |>
+  mutate(group = reorder(recode(group, Molluscs = "Mollusks"), `LEGO tags`)) |>
+  pivot_longer(-group, names_to = "measure", values_to = "p") |>
+  mutate(measure = factor(measure, levels = c("LEGO tags", "Described species", "Biomass")))
+ggplot(three_long, aes(p, group)) +
+  geom_col(width = 0.65, fill = "#257de0") +
+  geom_text(aes(label = lab_pct(p)), hjust = 0, nudge_x = 0.03, size = 3.4, colour = ink2) +
+  facet_wrap(~measure, nrow = 1) +
+  scale_x_continuous(labels = scales::label_percent(), breaks = c(0, 0.5, 1), limits = c(0, 1.32)) +
+  labs(x = NULL, y = NULL, title = "Three ways to fill a toy box") +
+  theme(panel.grid.major.y = element_blank(),
+        panel.grid.major.x = element_line(colour = "#e8e8e8", linewidth = 0.4),
+        axis.text.y = element_text(colour = ink),
+        strip.text = element_text(face = "bold", hjust = 0, colour = ink),
+        panel.spacing = unit(14, "pt"))
+```
+
+```{r nature-numbers}
+g <- function(grp, col) three[[col]][three$group == grp]
+```
+
+By species, plants come out about even: `r pct(g("Plants", "Described species"))` of the named species in these groups and `r pct(g("Plants", "LEGO tags"))` of the tags. The animals are where the species tally goes wrong. Arthropods are `r pct(g("Arthropods", "Described species"))` of the species and `r pct(g("Arthropods", "LEGO tags"))` of the tags. Mammals are `r lab_pct(g("Mammals", "Described species"))` of the species and `r pct(g("Mammals", "LEGO tags"))` of the tags, which is an overrepresentation of about a hundredfold.
+
+By weight, almost nothing but plants should be in the box. Plants are `r pct(g("Plants", "Biomass"))` of the biomass of these eight groups. All the mammals on Earth apart from us, livestock included, come to `r lab_pct(g("Mammals", "Biomass"))`, and all the wild birds to `r lab_pct(g("Birds", "Biomass"))`. A LEGO world built to scale by mass would be a forest with some fungus in it, and you would need a magnifying glass to find the lion.
+
+Neither yardstick is a rule for how a toy box ought to be filled. They are reference points, and measured against either one the toy box leans the same way: toward the animals most like us.
+
+### People and their animals
+
+There is one respect in which LEGO's mammals look more like the real world than the species counts suggest. Most of the mammal biomass on Earth is not wild. In the estimates of @baron2018, livestock outweigh all wild mammals combined by about `r round(0.10715 / 0.00734)` to 1, and humans outweigh them by about `r round(0.05537 / 0.00734)` to 1. Of every ton of mammal alive today, roughly `r pct(0.00734 / (0.10715 + 0.05537 + 0.00734))` is a wild animal.
+
+```{r domestic}
+domestic <- c("Dogs", "Cats", "Horse", "Foal", "Donkeys", "Donkey", "Pigs", "Cows", "Sheep",
+              "Goats", "Llama", "Alpaca", "Hamster", "Guinea Pig", "Ferret")
+dom_share <- sum(mammal_tags$sets[mammal_tags$tag %in% domestic]) / sum(mammal_tags$sets)
+```
+
+The LEGO mammals lean in the same direction, though nowhere near as far. `r pct(dom_share)` of mammal tags are for domesticated animals: dogs, cats, horses, and the residents of the farm sets. (I counted rabbits as wild, since tags couldn't differentiate between domesticated and wild.) And the most common mammal in LEGO is not in the tags at all. `r pct(overall$sets_minifig / overall$sets_analysed)` of the sets I analyzed include at least one minifigure, which makes the minifigure more widespread than every tagged organism put together. The minifigure counts do not separate humans from humanoids such as robots, aliens, and mythical creatures, but the bulk of minifigures are human.
+
+So the LEGO world and the real one have this in common: both are run by one species of primate, which has filled its surroundings with the handful of animals it finds useful or good company.
+
+### A slow diversification
+
+The mix of organisms is the one trend I am fairly willing to read, because it compares tags with other tags from the same years.
+
+```{r fig-mix}
+#| fig-cap: "Share of organism tags by group in each decade. The 2020s cover 2020 to 2026. Catch-all animal tags are left out."
+#| fig-alt: "Stacked bar chart with one bar per decade from the 1970s to the 2020s. Mammals fall from 77 percent of organism tags in the 1970s to 31 percent in the 2020s. Invertebrates appear in the 1990s at 15 percent and stay between 11 and 18 percent. Plants and fungi grow from 3 percent to 26 percent."
+#| fig-width: 7.5
+#| fig-height: 4.6
+mix <- groups |>
+  filter(group != "Unspecified animals") |>
+  mutate(broad = to_broad(group), decade = paste0(10 * (year %/% 10), "s")) |>
+  count(decade, broad, wt = sets, name = "occ") |>
+  group_by(decade) |> mutate(p = occ / sum(occ)) |> ungroup()
+ggplot(mix, aes(decade, p, fill = broad)) +
+  geom_col(width = 0.72, colour = "white", linewidth = 0.6, position = position_stack(reverse = TRUE)) +
+  geom_text(aes(label = ifelse(p >= 0.06, pct(p), "")), position = position_stack(vjust = 0.5, reverse = TRUE),
+            size = 3.4, colour = ifelse(mix$broad == "Invertebrates", "#0b0b0b", "white")) +
+  scale_fill_manual(values = broad_cols) +
+  scale_y_continuous(labels = scales::label_percent(), expand = expansion(mult = c(0, 0.02))) +
+  labs(x = NULL, y = "Share of organism tags", title = "Mammals make room") +
+  theme(panel.grid.major.y = element_blank())
+```
+
+In the 1970s the LEGO biosphere was horses, dogs, a few farm animals, and some birds: more than three quarters mammal. By the 2020s mammals are under a third. Invertebrates arrive in force in the 1990s: crabs in 1994, insects in 1995, and scorpions in 1998. Frogs turn up in 1997 and never leave. Dinosaurs get their first tag in 1993, which will surprise nobody who remembers that year's movies.
+
+The newest arrivals read like a list of animals the internet has recently fallen for: llamas and otters in 2020, red pandas and capybaras in 2021, and axolotls in 2022. The plant share grows fastest of all, helped by the adult-oriented Botanical Collection that began in 2021, though much of that growth reflects a bias in the tags, not a change in the sets. *Brick Built Plants* and *Grass* only appear as tags from 2012, but plant elements are far older than that. A 1958 pack called [Six Trees and Bushes](https://brickset.com/sets/230-2/Six-Trees-and-Bushes) carries a single tag, *Accessory*. Many later sets include molded plant parts, such as a small [bush](https://brickset.com/parts/design-6064) that serves as a clump of grass, or the leaves and trunk of a palm. These appear in a set's part list, but they are often only visible on close inspection of the set, and they were rarely tagged. The rise of plants in the chart is therefore best read as a rise in the plants that taggers recorded.
+
+### What this can and cannot say
+
+It can say that, as cataloged by its most devoted fans, LEGO's living world is a mammal's world that has been slowly letting other things in, and that plants remain a single undifferentiated green.
+
+It cannot say how many animals are in a set, whether children notice them, or whether the rise in wildlife is real or an effect of better record keeping. The next step is to stop relying on what people chose to tag and count the parts themselves. Brickset and other fan-run databases such as Rebrickable publish full part inventories, in which a molded lion is a lion, and a bush is a bush, whether or not anyone thought it worth mentioning.
+
+Part lists bring the opposite problem, though. A part records what a piece was molded as, not what it stands for in the finished model, and LEGO designers reuse pieces freely. Frog elements have been used to build plants, plant elements have been used as kelp, and a flower element famously serves as the anus of the [Majestic Tiger](https://www.lego.com/en-us/product/majestic-tiger-31129). Tags capture what people saw in a set and part lists capture what went into it, and neither is a complete census on its own. Combining the two is a post for another day.
+
+## Data and code availability
+
+The scripts that download and summarize the data, the table that maps each tag to a taxon, the reference numbers for species and biomass, and the summary tables behind the figures are in [this post's folder](https://github.com/bmaitner/doctor_recommended_toys/tree/main/posts/2027-01-01-lego-biodiversity) in the blog's repository. Brickset's raw data is not redistributed there; the download script will fetch it for anyone with a free API key. If you think a tag has been put in the wrong branch of the tree, the mapping table is the place to look, and corrections are welcome.
+
+LEGO is a trademark of the LEGO Group, which has no connection to this blog.

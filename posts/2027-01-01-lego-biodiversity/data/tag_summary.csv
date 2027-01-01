@@ -1,0 +1,163 @@
+"tag","sets","first_year","group","kingdom","phylum","class","order","family","rank","extinct"
+"Brick Built Animals",1536,1971,"Unspecified animals","Animalia",NA,NA,NA,NA,"kingdom",FALSE
+"Brick Built Tree",1099,1978,"Plants","Plantae","Tracheophyta",NA,NA,NA,"informal",FALSE
+"Birds",968,1971,"Birds","Animalia","Chordata","Aves",NA,NA,"class",FALSE
+"Dogs",640,1973,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Canidae","species",FALSE
+"Insects",528,1995,"Arthropods","Animalia","Arthropoda","Insecta",NA,NA,"class",FALSE
+"Fish",512,1980,"Fishes","Animalia","Chordata",NA,NA,NA,"informal",FALSE
+"Cats",477,1976,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Horse",452,1971,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Equidae","species",FALSE
+"Bear",288,1976,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Ursidae","family",FALSE
+"Frogs",256,1997,"Amphibians","Animalia","Chordata","Amphibia","Anura",NA,"order",FALSE
+"Dinosaurs",230,1993,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia",NA,NA,"class",TRUE
+"Lagomorphs",202,1981,"Mammals","Animalia","Chordata","Mammalia","Lagomorpha",NA,"order",FALSE
+"Pigs",179,1979,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Suidae","species",FALSE
+"Parrots",176,1982,"Birds","Animalia","Chordata","Aves","Psittaciformes",NA,"order",FALSE
+"Ducks",167,1971,"Birds","Animalia","Chordata","Aves","Anseriformes","Anatidae","family",FALSE
+"Crabs",163,1994,"Arthropods","Animalia","Arthropoda","Malacostraca","Decapoda",NA,"order",FALSE
+"Monkeys",162,1979,"Mammals","Animalia","Chordata","Mammalia","Primates",NA,"order",FALSE
+"Brick Built Plants",160,2012,"Plants","Plantae",NA,NA,NA,NA,"kingdom",FALSE
+"Elephants",154,1971,"Mammals","Animalia","Chordata","Mammalia","Proboscidea","Elephantidae","family",FALSE
+"Grass",149,2012,"Plants","Plantae","Tracheophyta","Liliopsida","Poales","Poaceae","family",FALSE
+"Mushroom",148,2003,"Fungi","Fungi","Basidiomycota","Agaricomycetes",NA,NA,"informal",FALSE
+"Bats",145,1997,"Mammals","Animalia","Chordata","Mammalia","Chiroptera",NA,"order",FALSE
+"Chickens",145,1976,"Birds","Animalia","Chordata","Aves","Galliformes","Phasianidae","species",FALSE
+"Sharks",137,1989,"Fishes","Animalia","Chordata","Chondrichthyes",NA,NA,"informal",FALSE
+"Alligators And Crocodiles",136,1981,"Reptiles","Animalia","Chordata","Reptilia","Crocodilia",NA,"order",FALSE
+"Christmas Tree",127,1997,"Plants","Plantae","Tracheophyta","Pinopsida","Pinales","Pinaceae","family",FALSE
+"Lions",126,1973,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Mouse",125,1979,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Muridae","genus",FALSE
+"Owls",117,2001,"Birds","Animalia","Chordata","Aves","Strigiformes",NA,"order",FALSE
+"Sheep",111,1973,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Bovidae","species",FALSE
+"Turtles",109,1981,"Reptiles","Animalia","Chordata","Reptilia","Testudines",NA,"order",FALSE
+"Tigers",104,1987,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Scorpions",103,1998,"Arthropods","Animalia","Arthropoda","Arachnida","Scorpiones",NA,"order",FALSE
+"Penguins",102,1986,"Birds","Animalia","Chordata","Aves","Sphenisciformes","Spheniscidae","family",FALSE
+"Giraffes",100,1976,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Giraffidae","genus",FALSE
+"Bee",98,1995,"Arthropods","Animalia","Arthropoda","Insecta","Hymenoptera","Apidae","family",FALSE
+"Cows",95,1973,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Bovidae","species",FALSE
+"Rats",93,1999,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Muridae","genus",FALSE
+"Deer",85,1977,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Cervidae","family",FALSE
+"Squirrels",79,1976,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Sciuridae","family",FALSE
+"Ladybirds",77,1995,"Arthropods","Animalia","Arthropoda","Insecta","Coleoptera","Coccinellidae","family",FALSE
+"Tyrannosaurus Rex",75,1995,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Tyrannosauridae","species",TRUE
+"Octopus",72,1989,"Molluscs","Animalia","Mollusca","Cephalopoda","Octopoda",NA,"order",FALSE
+"Panda Bear",66,1981,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Ursidae","species",FALSE
+"Cactus",63,1977,"Plants","Plantae","Tracheophyta","Magnoliopsida","Caryophyllales","Cactaceae","family",FALSE
+"Bamboo",56,2006,"Plants","Plantae","Tracheophyta","Liliopsida","Poales","Poaceae","family",FALSE
+"Polar Bear",56,1987,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Ursidae","species",FALSE
+"Reindeer",55,1977,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Cervidae","species",FALSE
+"Whale",55,1995,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla",NA,"order",FALSE
+"Dolphins",53,1995,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Delphinidae","family",FALSE
+"Foal",51,1994,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Equidae","species",FALSE
+"Wolf",51,2002,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Canidae","species",FALSE
+"Fox",50,1979,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Canidae","family",FALSE
+"Botanical Collection",49,2021,"Plants","Plantae",NA,NA,NA,NA,"kingdom",FALSE
+"Snail",47,1997,"Molluscs","Animalia","Mollusca","Gastropoda",NA,NA,"class",FALSE
+"Hedgehogs",44,2000,"Mammals","Animalia","Chordata","Mammalia","Eulipotyphla","Erinaceidae","family",FALSE
+"Oyster",44,1998,"Molluscs","Animalia","Mollusca","Bivalvia","Ostreida","Ostreidae","family",FALSE
+"Starfish",42,1998,"Other invertebrates","Animalia","Echinodermata","Asteroidea",NA,NA,"class",FALSE
+"Raptor",41,1997,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Dromaeosauridae","family",TRUE
+"Turkey",40,1994,"Birds","Animalia","Chordata","Aves","Galliformes","Phasianidae","species",FALSE
+"Triceratops",39,1997,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Ceratopsidae","genus",TRUE
+"Coral Reef",38,2019,"Other invertebrates","Animalia","Cnidaria","Anthozoa",NA,NA,"class",FALSE
+"Hippopotamus",38,1977,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Hippopotamidae","species",FALSE
+"Raccoons",37,1979,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Procyonidae","genus",FALSE
+"Seals",32,1976,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Phocidae","family",FALSE
+"Pteranodon",31,1997,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Pterosauria","Pteranodontidae","genus",TRUE
+"Goats",30,1979,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Bovidae","species",FALSE
+"Squid",29,1998,"Molluscs","Animalia","Mollusca","Cephalopoda",NA,NA,"class",FALSE
+"Gorilla",28,1976,"Mammals","Animalia","Chordata","Mammalia","Primates","Hominidae","genus",FALSE
+"Hamster",27,2009,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Cricetidae","family",FALSE
+"Seahorse",27,2003,"Fishes","Animalia","Chordata","Actinopterygii","Syngnathiformes","Syngnathidae","genus",FALSE
+"Eagles",26,2011,"Birds","Animalia","Chordata","Aves","Accipitriformes","Accipitridae","family",FALSE
+"Flamingo",26,2006,"Birds","Animalia","Chordata","Aves","Phoenicopteriformes","Phoenicopteridae","family",FALSE
+"Animal Sculptures",24,2015,"Unspecified animals","Animalia",NA,NA,NA,NA,"kingdom",FALSE
+"Brachiosaurus",22,1997,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Brachiosauridae","genus",TRUE
+"Seagull",22,1984,"Birds","Animalia","Chordata","Aves","Charadriiformes","Laridae","family",FALSE
+"Chameleon",21,2003,"Reptiles","Animalia","Chordata","Reptilia","Squamata","Chamaeleonidae","family",FALSE
+"Manta Ray",21,1999,"Fishes","Animalia","Chordata","Chondrichthyes","Myliobatiformes","Mobulidae","genus",FALSE
+"Rhinoceros",21,1997,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Rhinocerotidae","family",FALSE
+"Sea Sponge",21,2006,"Other invertebrates","Animalia","Porifera",NA,NA,NA,"phylum",FALSE
+"Sabretooth Tigers",20,2010,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","genus",TRUE
+"Stingray",20,1997,"Fishes","Animalia","Chordata","Chondrichthyes","Myliobatiformes",NA,"order",FALSE
+"Jellyfish",19,2005,"Other invertebrates","Animalia","Cnidaria",NA,NA,NA,"phylum",FALSE
+"Pterodactyl",18,1997,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Pterosauria",NA,"order",TRUE
+"Donkeys",17,1999,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Equidae","species",FALSE
+"Sugarcane",17,2014,"Plants","Plantae","Tracheophyta","Liliopsida","Poales","Poaceae","genus",FALSE
+"Toucan",17,1997,"Birds","Animalia","Chordata","Aves","Piciformes","Ramphastidae","family",FALSE
+"Zebras",17,1977,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Equidae","genus",FALSE
+"Stegosaurus",16,1998,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Stegosauridae","genus",TRUE
+"Orcas",15,1995,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Delphinidae","species",FALSE
+"Worm",15,2000,"Other invertebrates","Animalia",NA,NA,NA,NA,"informal",FALSE
+"Lobster",14,2003,"Arthropods","Animalia","Arthropoda","Malacostraca","Decapoda","Nephropidae","family",FALSE
+"Panther",14,1994,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","genus",FALSE
+"Walrus",14,1984,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Odobenidae","species",FALSE
+"Angler Fish",13,2004,"Fishes","Animalia","Chordata","Actinopterygii","Lophiiformes",NA,"order",FALSE
+"Sawfish",13,1997,"Fishes","Animalia","Chordata","Chondrichthyes","Rhinopristiformes","Pristidae","family",FALSE
+"Swan",13,2003,"Birds","Animalia","Chordata","Aves","Anseriformes","Anatidae","genus",FALSE
+"Llama",12,2020,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Camelidae","species",FALSE
+"Camel",11,1976,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Camelidae","genus",FALSE
+"Crow",11,1980,"Birds","Animalia","Chordata","Aves","Passeriformes","Corvidae","genus",FALSE
+"Pigeons",11,2025,"Birds","Animalia","Chordata","Aves","Columbiformes","Columbidae","family",FALSE
+"Koala",9,2015,"Mammals","Animalia","Chordata","Mammalia","Diprotodontia","Phascolarctidae","species",FALSE
+"Ostrich",9,2002,"Birds","Animalia","Chordata","Aves","Struthioniformes","Struthionidae","genus",FALSE
+"Red Panda",9,2021,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Ailuridae","species",FALSE
+"Wild Animals",9,2024,"Unspecified animals","Animalia",NA,NA,NA,NA,"kingdom",FALSE
+"Ant",8,2003,"Arthropods","Animalia","Arthropoda","Insecta","Hymenoptera","Formicidae","family",FALSE
+"Gecko",8,2023,"Reptiles","Animalia","Chordata","Reptilia","Squamata",NA,"order",FALSE
+"Leopard",8,2001,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Otter",8,2020,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Mustelidae","family",FALSE
+"Ankylosaurus",7,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Ankylosauridae","genus",TRUE
+"Narwhal",7,2017,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Monodontidae","species",FALSE
+"Skunk",7,2013,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Mephitidae","family",FALSE
+"Axolotl",6,2022,"Amphibians","Animalia","Chordata","Amphibia","Urodela","Ambystomatidae","species",FALSE
+"Beaver",6,2013,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Castoridae","genus",FALSE
+"Capybara",6,2021,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Caviidae","species",FALSE
+"Clownfish",6,2011,"Fishes","Animalia","Chordata","Actinopterygii","Blenniiformes","Pomacentridae","genus",FALSE
+"Jaguar",6,2004,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Alpaca",5,2020,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Camelidae","species",FALSE
+"Cheetahs",5,2018,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Chipmunks",5,2019,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Sciuridae","genus",FALSE
+"Cricket",5,2020,"Arthropods","Animalia","Arthropoda","Insecta","Orthoptera","Gryllidae","family",FALSE
+"Dilophosaurus",5,2015,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Dilophosauridae","genus",TRUE
+"Kangaroo",5,1976,"Mammals","Animalia","Chordata","Mammalia","Diprotodontia","Macropodidae","family",FALSE
+"Ocelot",5,2016,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Felidae","species",FALSE
+"Plesiosaurus",5,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Plesiosauria","Plesiosauridae","genus",TRUE
+"Pufferfish",5,2007,"Fishes","Animalia","Chordata","Actinopterygii","Tetraodontiformes","Tetraodontidae","family",FALSE
+"Scarab",5,2011,"Arthropods","Animalia","Arthropoda","Insecta","Coleoptera","Scarabaeidae","family",FALSE
+"Seeds",5,2018,"Plants","Plantae","Tracheophyta",NA,NA,NA,"informal",FALSE
+"Shrimp",5,2015,"Arthropods","Animalia","Arthropoda","Malacostraca","Decapoda",NA,"order",FALSE
+"Sloths",5,2015,"Mammals","Animalia","Chordata","Mammalia","Pilosa",NA,"order",FALSE
+"Baby Dinosaur",4,2024,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia",NA,NA,"class",TRUE
+"Diplodocus",4,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Diplodocidae","genus",TRUE
+"Object With Flowers",4,2024,"Plants","Plantae","Tracheophyta","Magnoliopsida",NA,NA,"informal",FALSE
+"Peacocks",4,2023,"Birds","Animalia","Chordata","Aves","Galliformes","Phasianidae","genus",FALSE
+"Spinosaurus",4,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Spinosauridae","genus",TRUE
+"Bison",3,1998,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Bovidae","genus",FALSE
+"Coelophysis",3,2012,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Coelophysidae","genus",TRUE
+"Donkey",3,2026,"Mammals","Animalia","Chordata","Mammalia","Perissodactyla","Equidae","species",FALSE
+"Ferret",3,2025,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Mustelidae","species",FALSE
+"Iguanodon",3,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Iguanodontidae","genus",TRUE
+"Mammoth",3,2006,"Mammals","Animalia","Chordata","Mammalia","Proboscidea","Elephantidae","genus",TRUE
+"Mosasaurus",3,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Squamata","Mosasauridae","genus",TRUE
+"Parasaurolophus",3,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Hadrosauridae","genus",TRUE
+"Puffins",3,2025,"Birds","Animalia","Chordata","Aves","Charadriiformes","Alcidae","genus",FALSE
+"Succulent",3,2022,"Plants","Plantae","Tracheophyta",NA,NA,NA,"informal",FALSE
+"Arctic Wolf",2,2025,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Canidae","species",FALSE
+"Atrociraptor",2,2022,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Dromaeosauridae","genus",TRUE
+"Caterpillar",2,2025,"Arthropods","Animalia","Arthropoda","Insecta","Lepidoptera",NA,"order",FALSE
+"Guinea Pig",2,2025,"Mammals","Animalia","Chordata","Mammalia","Rodentia","Caviidae","species",FALSE
+"Platypus",2,2012,"Mammals","Animalia","Chordata","Mammalia","Monotremata","Ornithorhynchidae","species",FALSE
+"Allosaurus",1,2024,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Allosauridae","genus",TRUE
+"Angelfish",1,2025,"Fishes","Animalia","Chordata","Actinopterygii",NA,NA,"informal",FALSE
+"Armadillo",1,2025,"Mammals","Animalia","Chordata","Mammalia","Cingulata",NA,"order",FALSE
+"Buffalo",1,2024,"Mammals","Animalia","Chordata","Mammalia","Artiodactyla","Bovidae","family",FALSE
+"Camarasaurus",1,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Camarasauridae","genus",TRUE
+"Centipede",1,2022,"Arthropods","Animalia","Arthropoda","Chilopoda",NA,NA,"class",FALSE
+"Centrosaurus",1,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Ceratopsidae","genus",TRUE
+"Ouranosaurus",1,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia",NA,"genus",TRUE
+"Pyroraptor",1,2022,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia","Dromaeosauridae","genus",TRUE
+"Sea Leopard",1,2022,"Mammals","Animalia","Chordata","Mammalia","Carnivora","Phocidae","species",FALSE
+"Styracosaurus",1,2001,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Ornithischia","Ceratopsidae","genus",TRUE
+"Titanosaurus",1,2025,"Dinosaurs and other extinct reptiles","Animalia","Chordata","Reptilia","Saurischia",NA,"genus",TRUE

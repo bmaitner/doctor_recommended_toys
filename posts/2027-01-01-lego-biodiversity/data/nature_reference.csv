@@ -1,0 +1,9 @@
+group,lego_groups,described_species,biomass_gtc,biomass_rows
+Mammals,Mammals,9170,0.11449,Wild mammals + Livestock
+Birds,Birds,12901,0.00166,Wild birds
+Reptiles,Reptiles,14374,0.003,Supplementary text (not in Table 1)
+Fish,Fishes,43707,0.66761,Fish
+Arthropods,Arthropods,1353273,1.15192,Terrestrial arthropods + Marine arthropods
+Molluscs,Molluscs,180198,0.18198,Molluscs
+Plants,Plants,409115,450,Plants
+Fungi,Fungi,172052,12.12682,Fungi

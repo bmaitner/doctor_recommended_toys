@@ -1,0 +1,163 @@
+tag,group,kingdom,phylum,class,order,family,rank,extinct
+Dogs,Mammals,Animalia,Chordata,Mammalia,Carnivora,Canidae,species,FALSE
+Wolf,Mammals,Animalia,Chordata,Mammalia,Carnivora,Canidae,species,FALSE
+Arctic Wolf,Mammals,Animalia,Chordata,Mammalia,Carnivora,Canidae,species,FALSE
+Fox,Mammals,Animalia,Chordata,Mammalia,Carnivora,Canidae,family,FALSE
+Cats,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Lions,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Tigers,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Leopard,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Jaguar,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Panther,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,genus,FALSE
+Cheetahs,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Ocelot,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,species,FALSE
+Sabretooth Tigers,Mammals,Animalia,Chordata,Mammalia,Carnivora,Felidae,genus,TRUE
+Bear,Mammals,Animalia,Chordata,Mammalia,Carnivora,Ursidae,family,FALSE
+Polar Bear,Mammals,Animalia,Chordata,Mammalia,Carnivora,Ursidae,species,FALSE
+Panda Bear,Mammals,Animalia,Chordata,Mammalia,Carnivora,Ursidae,species,FALSE
+Raccoons,Mammals,Animalia,Chordata,Mammalia,Carnivora,Procyonidae,genus,FALSE
+Red Panda,Mammals,Animalia,Chordata,Mammalia,Carnivora,Ailuridae,species,FALSE
+Otter,Mammals,Animalia,Chordata,Mammalia,Carnivora,Mustelidae,family,FALSE
+Ferret,Mammals,Animalia,Chordata,Mammalia,Carnivora,Mustelidae,species,FALSE
+Skunk,Mammals,Animalia,Chordata,Mammalia,Carnivora,Mephitidae,family,FALSE
+Seals,Mammals,Animalia,Chordata,Mammalia,Carnivora,Phocidae,family,FALSE
+Sea Leopard,Mammals,Animalia,Chordata,Mammalia,Carnivora,Phocidae,species,FALSE
+Walrus,Mammals,Animalia,Chordata,Mammalia,Carnivora,Odobenidae,species,FALSE
+Horse,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Equidae,species,FALSE
+Foal,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Equidae,species,FALSE
+Donkeys,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Equidae,species,FALSE
+Donkey,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Equidae,species,FALSE
+Zebras,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Equidae,genus,FALSE
+Rhinoceros,Mammals,Animalia,Chordata,Mammalia,Perissodactyla,Rhinocerotidae,family,FALSE
+Pigs,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Suidae,species,FALSE
+Cows,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,species,FALSE
+Sheep,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,species,FALSE
+Goats,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,species,FALSE
+Bison,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,genus,FALSE
+Buffalo,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Bovidae,family,FALSE
+Deer,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,family,FALSE
+Reindeer,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Cervidae,species,FALSE
+Giraffes,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Giraffidae,genus,FALSE
+Hippopotamus,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Hippopotamidae,species,FALSE
+Camel,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Camelidae,genus,FALSE
+Llama,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Camelidae,species,FALSE
+Alpaca,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Camelidae,species,FALSE
+Whale,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,,order,FALSE
+Dolphins,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Delphinidae,family,FALSE
+Orcas,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Delphinidae,species,FALSE
+Narwhal,Mammals,Animalia,Chordata,Mammalia,Artiodactyla,Monodontidae,species,FALSE
+Lagomorphs,Mammals,Animalia,Chordata,Mammalia,Lagomorpha,,order,FALSE
+Mouse,Mammals,Animalia,Chordata,Mammalia,Rodentia,Muridae,genus,FALSE
+Rats,Mammals,Animalia,Chordata,Mammalia,Rodentia,Muridae,genus,FALSE
+Hamster,Mammals,Animalia,Chordata,Mammalia,Rodentia,Cricetidae,family,FALSE
+Guinea Pig,Mammals,Animalia,Chordata,Mammalia,Rodentia,Caviidae,species,FALSE
+Capybara,Mammals,Animalia,Chordata,Mammalia,Rodentia,Caviidae,species,FALSE
+Squirrels,Mammals,Animalia,Chordata,Mammalia,Rodentia,Sciuridae,family,FALSE
+Chipmunks,Mammals,Animalia,Chordata,Mammalia,Rodentia,Sciuridae,genus,FALSE
+Beaver,Mammals,Animalia,Chordata,Mammalia,Rodentia,Castoridae,genus,FALSE
+Monkeys,Mammals,Animalia,Chordata,Mammalia,Primates,,order,FALSE
+Gorilla,Mammals,Animalia,Chordata,Mammalia,Primates,Hominidae,genus,FALSE
+Bats,Mammals,Animalia,Chordata,Mammalia,Chiroptera,,order,FALSE
+Elephants,Mammals,Animalia,Chordata,Mammalia,Proboscidea,Elephantidae,family,FALSE
+Mammoth,Mammals,Animalia,Chordata,Mammalia,Proboscidea,Elephantidae,genus,TRUE
+Hedgehogs,Mammals,Animalia,Chordata,Mammalia,Eulipotyphla,Erinaceidae,family,FALSE
+Sloths,Mammals,Animalia,Chordata,Mammalia,Pilosa,,order,FALSE
+Armadillo,Mammals,Animalia,Chordata,Mammalia,Cingulata,,order,FALSE
+Koala,Mammals,Animalia,Chordata,Mammalia,Diprotodontia,Phascolarctidae,species,FALSE
+Kangaroo,Mammals,Animalia,Chordata,Mammalia,Diprotodontia,Macropodidae,family,FALSE
+Platypus,Mammals,Animalia,Chordata,Mammalia,Monotremata,Ornithorhynchidae,species,FALSE
+Birds,Birds,Animalia,Chordata,Aves,,,class,FALSE
+Ducks,Birds,Animalia,Chordata,Aves,Anseriformes,Anatidae,family,FALSE
+Swan,Birds,Animalia,Chordata,Aves,Anseriformes,Anatidae,genus,FALSE
+Chickens,Birds,Animalia,Chordata,Aves,Galliformes,Phasianidae,species,FALSE
+Turkey,Birds,Animalia,Chordata,Aves,Galliformes,Phasianidae,species,FALSE
+Peacocks,Birds,Animalia,Chordata,Aves,Galliformes,Phasianidae,genus,FALSE
+Parrots,Birds,Animalia,Chordata,Aves,Psittaciformes,,order,FALSE
+Toucan,Birds,Animalia,Chordata,Aves,Piciformes,Ramphastidae,family,FALSE
+Owls,Birds,Animalia,Chordata,Aves,Strigiformes,,order,FALSE
+Penguins,Birds,Animalia,Chordata,Aves,Sphenisciformes,Spheniscidae,family,FALSE
+Eagles,Birds,Animalia,Chordata,Aves,Accipitriformes,Accipitridae,family,FALSE
+Seagull,Birds,Animalia,Chordata,Aves,Charadriiformes,Laridae,family,FALSE
+Puffins,Birds,Animalia,Chordata,Aves,Charadriiformes,Alcidae,genus,FALSE
+Flamingo,Birds,Animalia,Chordata,Aves,Phoenicopteriformes,Phoenicopteridae,family,FALSE
+Pigeons,Birds,Animalia,Chordata,Aves,Columbiformes,Columbidae,family,FALSE
+Crow,Birds,Animalia,Chordata,Aves,Passeriformes,Corvidae,genus,FALSE
+Ostrich,Birds,Animalia,Chordata,Aves,Struthioniformes,Struthionidae,genus,FALSE
+Alligators And Crocodiles,Reptiles,Animalia,Chordata,Reptilia,Crocodilia,,order,FALSE
+Turtles,Reptiles,Animalia,Chordata,Reptilia,Testudines,,order,FALSE
+Chameleon,Reptiles,Animalia,Chordata,Reptilia,Squamata,Chamaeleonidae,family,FALSE
+Gecko,Reptiles,Animalia,Chordata,Reptilia,Squamata,,order,FALSE
+Dinosaurs,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,,,class,TRUE
+Baby Dinosaur,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,,,class,TRUE
+Tyrannosaurus Rex,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Tyrannosauridae,species,TRUE
+Raptor,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Dromaeosauridae,family,TRUE
+Atrociraptor,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Dromaeosauridae,genus,TRUE
+Pyroraptor,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Dromaeosauridae,genus,TRUE
+Allosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Allosauridae,genus,TRUE
+Dilophosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Dilophosauridae,genus,TRUE
+Spinosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Spinosauridae,genus,TRUE
+Coelophysis,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Coelophysidae,genus,TRUE
+Brachiosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Brachiosauridae,genus,TRUE
+Diplodocus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Diplodocidae,genus,TRUE
+Camarasaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,Camarasauridae,genus,TRUE
+Titanosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Saurischia,,genus,TRUE
+Triceratops,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Ceratopsidae,genus,TRUE
+Centrosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Ceratopsidae,genus,TRUE
+Styracosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Ceratopsidae,genus,TRUE
+Stegosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Stegosauridae,genus,TRUE
+Ankylosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Ankylosauridae,genus,TRUE
+Iguanodon,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Iguanodontidae,genus,TRUE
+Ouranosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,,genus,TRUE
+Parasaurolophus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Ornithischia,Hadrosauridae,genus,TRUE
+Pteranodon,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Pterosauria,Pteranodontidae,genus,TRUE
+Pterodactyl,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Pterosauria,,order,TRUE
+Plesiosaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Plesiosauria,Plesiosauridae,genus,TRUE
+Mosasaurus,Dinosaurs and other extinct reptiles,Animalia,Chordata,Reptilia,Squamata,Mosasauridae,genus,TRUE
+Frogs,Amphibians,Animalia,Chordata,Amphibia,Anura,,order,FALSE
+Axolotl,Amphibians,Animalia,Chordata,Amphibia,Urodela,Ambystomatidae,species,FALSE
+Fish,Fishes,Animalia,Chordata,,,,informal,FALSE
+Clownfish,Fishes,Animalia,Chordata,Actinopterygii,Blenniiformes,Pomacentridae,genus,FALSE
+Angelfish,Fishes,Animalia,Chordata,Actinopterygii,,,informal,FALSE
+Seahorse,Fishes,Animalia,Chordata,Actinopterygii,Syngnathiformes,Syngnathidae,genus,FALSE
+Pufferfish,Fishes,Animalia,Chordata,Actinopterygii,Tetraodontiformes,Tetraodontidae,family,FALSE
+Angler Fish,Fishes,Animalia,Chordata,Actinopterygii,Lophiiformes,,order,FALSE
+Sharks,Fishes,Animalia,Chordata,Chondrichthyes,,,informal,FALSE
+Manta Ray,Fishes,Animalia,Chordata,Chondrichthyes,Myliobatiformes,Mobulidae,genus,FALSE
+Stingray,Fishes,Animalia,Chordata,Chondrichthyes,Myliobatiformes,,order,FALSE
+Sawfish,Fishes,Animalia,Chordata,Chondrichthyes,Rhinopristiformes,Pristidae,family,FALSE
+Insects,Arthropods,Animalia,Arthropoda,Insecta,,,class,FALSE
+Bee,Arthropods,Animalia,Arthropoda,Insecta,Hymenoptera,Apidae,family,FALSE
+Ant,Arthropods,Animalia,Arthropoda,Insecta,Hymenoptera,Formicidae,family,FALSE
+Ladybirds,Arthropods,Animalia,Arthropoda,Insecta,Coleoptera,Coccinellidae,family,FALSE
+Scarab,Arthropods,Animalia,Arthropoda,Insecta,Coleoptera,Scarabaeidae,family,FALSE
+Caterpillar,Arthropods,Animalia,Arthropoda,Insecta,Lepidoptera,,order,FALSE
+Cricket,Arthropods,Animalia,Arthropoda,Insecta,Orthoptera,Gryllidae,family,FALSE
+Scorpions,Arthropods,Animalia,Arthropoda,Arachnida,Scorpiones,,order,FALSE
+Centipede,Arthropods,Animalia,Arthropoda,Chilopoda,,,class,FALSE
+Crabs,Arthropods,Animalia,Arthropoda,Malacostraca,Decapoda,,order,FALSE
+Lobster,Arthropods,Animalia,Arthropoda,Malacostraca,Decapoda,Nephropidae,family,FALSE
+Shrimp,Arthropods,Animalia,Arthropoda,Malacostraca,Decapoda,,order,FALSE
+Octopus,Molluscs,Animalia,Mollusca,Cephalopoda,Octopoda,,order,FALSE
+Squid,Molluscs,Animalia,Mollusca,Cephalopoda,,,class,FALSE
+Snail,Molluscs,Animalia,Mollusca,Gastropoda,,,class,FALSE
+Oyster,Molluscs,Animalia,Mollusca,Bivalvia,Ostreida,Ostreidae,family,FALSE
+Starfish,Other invertebrates,Animalia,Echinodermata,Asteroidea,,,class,FALSE
+Jellyfish,Other invertebrates,Animalia,Cnidaria,,,,phylum,FALSE
+Coral Reef,Other invertebrates,Animalia,Cnidaria,Anthozoa,,,class,FALSE
+Sea Sponge,Other invertebrates,Animalia,Porifera,,,,phylum,FALSE
+Worm,Other invertebrates,Animalia,,,,,informal,FALSE
+Brick Built Animals,Unspecified animals,Animalia,,,,,kingdom,FALSE
+Animal Sculptures,Unspecified animals,Animalia,,,,,kingdom,FALSE
+Wild Animals,Unspecified animals,Animalia,,,,,kingdom,FALSE
+Brick Built Tree,Plants,Plantae,Tracheophyta,,,,informal,FALSE
+Brick Built Plants,Plants,Plantae,,,,,kingdom,FALSE
+Botanical Collection,Plants,Plantae,,,,,kingdom,FALSE
+Object With Flowers,Plants,Plantae,Tracheophyta,Magnoliopsida,,,informal,FALSE
+Christmas Tree,Plants,Plantae,Tracheophyta,Pinopsida,Pinales,Pinaceae,family,FALSE
+Grass,Plants,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,family,FALSE
+Bamboo,Plants,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,family,FALSE
+Sugarcane,Plants,Plantae,Tracheophyta,Liliopsida,Poales,Poaceae,genus,FALSE
+Cactus,Plants,Plantae,Tracheophyta,Magnoliopsida,Caryophyllales,Cactaceae,family,FALSE
+Succulent,Plants,Plantae,Tracheophyta,,,,informal,FALSE
+Seeds,Plants,Plantae,Tracheophyta,,,,informal,FALSE
+Mushroom,Fungi,Fungi,Basidiomycota,Agaricomycetes,,,informal,FALSE
