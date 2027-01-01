@@ -1,0 +1,138 @@
+/*-- scss:defaults --*/
+// Shared layer: fonts, layout and shapes. A palette file sets the colours.
+// The look: a toy-aisle peg wall. Posts hang as carded figures on the home page,
+// and each post opens with a back-of-the-package file card.
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Courier+Prime:wght@400;700&family=Fredoka:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap');
+$font-family-sans-serif: "Source Serif 4", Georgia, serif !default;
+$headings-font-family: "Fredoka", system-ui, sans-serif !default;
+$font-size-root: 18px !default;
+$display-font: "Bowlby One", "Fredoka", sans-serif !default;
+$mono-font: "Courier Prime", "Courier New", monospace !default;
+$board: #fdfdfb !default;
+$dot: #d6d6d6 !default;
+$ink: #111 !default;
+$card: #fff !default;
+$file-bg: #fff8e1 !default;
+$red: #e3262b !default;
+$yellow: #ffd91a !default;
+$cyan: #18b5e6 !default;
+$on-bright: #111 !default;   // text on yellow, cyan and other bright fills, in both modes
+// 14-point starburst for sticker badges
+$starburst: polygon(50.0% 0.0%, 58.5% 13.0%, 71.7% 5.0%, 73.7% 20.3%, 89.1% 18.8%, 84.2% 33.5%, 98.7% 38.9%, 88.0% 50.0%, 98.7% 61.1%, 84.2% 66.5%, 89.1% 81.2%, 73.7% 79.7%, 71.7% 95.0%, 58.5% 87.0%, 50.0% 100.0%, 41.5% 87.0%, 28.3% 95.0%, 26.3% 79.7%, 10.9% 81.2%, 15.8% 66.5%, 1.3% 61.1%, 12.0% 50.0%, 1.3% 38.9%, 15.8% 33.5%, 10.9% 18.8%, 26.3% 20.3%, 28.3% 5.0%, 41.5% 13.0%) !default;
+
+/*-- scss:rules --*/
+body {
+  line-height: 1.65;
+  background-image: radial-gradient($dot 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+// ---- Navbar ----
+.navbar { border-bottom: 3px solid $yellow; }
+.navbar-brand .navbar-title { font-family: $display-font; font-size: 1.05rem; letter-spacing: .02em; color: $yellow !important; }
+.navbar .nav-link { font-family: $headings-font-family; font-weight: 500; }
+
+h1, h2, h3, h4 { font-family: $headings-font-family; font-weight: 600; }
+h2 { margin-top: 2.2rem; padding-bottom: .25rem; border-bottom: 3px solid $yellow !important; }
+
+// ---- Masthead: the title block on the home page and on plain pages ----
+#title-block-header {
+  position: relative; padding: 1.6rem 1.75rem; margin: 1.5rem 0 2rem;
+  background: $red; border: 3px solid $ink; border-radius: 12px; box-shadow: 6px 6px 0 $ink;
+}
+#title-block-header h1.title {
+  font-family: $display-font; font-weight: 400; font-size: 2.3rem; line-height: 1.1; margin: 0;
+  color: #fff; text-shadow: 3px 3px 0 #111; letter-spacing: .01em;
+}
+#title-block-header .subtitle { font-family: $headings-font-family; font-weight: 600; font-size: 1.25rem; color: $yellow; margin: .4rem 0 0; }
+#title-block-header .description { color: #fff; margin-top: .4rem; }
+#title-block-header .description p { margin: 0; }
+
+// Home page only: a starburst sticker on the masthead
+body.home #title-block-header { padding-right: 9.5rem; }
+body.home #title-block-header::after {
+  content: "NOW WITH CITATIONS!"; position: absolute; right: 1.1rem; top: 50%;
+  width: 7.2rem; height: 7.2rem; padding: 1.3rem; box-sizing: border-box;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-family: $display-font; font-size: .68rem; line-height: 1.15; color: $on-bright;
+  background: $yellow; clip-path: $starburst; transform: translateY(-50%) rotate(-10deg);
+}
+
+// ---- Peg wall: the post grid on the home page ----
+.peg-wall { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 1.2rem; margin: 1.5rem 0 2rem; }
+.peg-card {
+  position: relative; background: $card; border: 3px solid $ink; border-radius: 10px;
+  box-shadow: 5px 5px 0 $ink; transition: transform .15s ease, box-shadow .15s ease; transform-origin: 50% 12px;
+}
+.peg-card:hover, .peg-card:focus-within { transform: rotate(-1.5deg) translateY(2px); box-shadow: 7px 7px 0 $ink; }
+.peg-card a.peg-link { display: block; color: inherit; text-decoration: none; border-radius: 7px; overflow: hidden; height: 100%; }
+// Hang tab with its punched slot, then a hazard stripe
+.peg-tab { height: 38px; display: flex; align-items: center; justify-content: center; background: var(--peg); }
+.peg-tab i { display: block; width: 50px; height: 13px; border-radius: 8px; background: $board; border: 2px solid $ink; }
+.peg-stripe { height: 10px; border-top: 2px solid $ink; border-bottom: 2px solid $ink; background: var(--peg) repeating-linear-gradient(135deg, transparent 0 8px, rgba(17, 17, 17, .85) 8px 12px); }
+.peg-c0 { --peg: #{$cyan}; } .peg-c1 { --peg: #{$yellow}; } .peg-c2 { --peg: #{$red}; }
+// The plastic bubble holding the "figure": the post image, or a stand-in robot
+.peg-blister {
+  position: relative; margin: .9rem .9rem .6rem; height: 150px; overflow: hidden;
+  border: 2px solid $ink; border-radius: 46px 46px 12px 12px; background: mix($cyan, $card, 12%);
+  display: flex; align-items: center; justify-content: center;
+}
+.peg-blister img { width: 100%; height: 100%; object-fit: cover; }
+.peg-blister svg { height: 78%; width: auto; }
+.peg-blister::after { // highlight on the plastic
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 0 12%, rgba(255, 255, 255, .55) 12% 18%, transparent 18% 22%, rgba(255, 255, 255, .3) 22% 24%, transparent 24%);
+}
+.peg-title { font-family: $headings-font-family; font-weight: 700; font-size: 1.08rem; line-height: 1.2; margin: 0; padding: 0 .9rem; color: $headings-color; }
+.peg-desc { font-size: .85rem; line-height: 1.4; margin: .35rem 0 0; padding: 0 .9rem; }
+.peg-meta { font-family: $headings-font-family; font-weight: 500; font-size: .78rem; margin: .5rem 0 0; padding: 0 .9rem; opacity: .8; }
+.peg-tags { padding: .5rem .9rem .9rem; display: flex; flex-wrap: wrap; gap: .3rem; }
+.peg-tag, #title-block-header .quarto-category {
+  font-family: $headings-font-family; font-weight: 600; font-size: .7rem; text-transform: none;
+  background: $yellow; color: $on-bright; border: 2px solid $ink; border-radius: 4px 11px 4px 11px; padding: 0 .45rem; opacity: 1;
+}
+.peg-new {
+  position: absolute; top: 24px; right: -12px; z-index: 2; width: 4.2rem; height: 4.2rem;
+  display: flex; align-items: center; justify-content: center;
+  font-family: $display-font; font-size: .72rem; color: #fff; background: $red;
+  clip-path: $starburst; transform: rotate(12deg);
+}
+.peg-c2 .peg-new { background: $yellow; color: $on-bright; }
+@media (max-width: 991px) { .peg-wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) {
+  .peg-wall { grid-template-columns: 1fr; }
+  .peg-new { right: -6px; }
+  #title-block-header { padding: 1.2rem 1rem; box-shadow: 4px 4px 0 $ink; }
+  #title-block-header h1.title { font-size: 1.7rem; }
+  body.home #title-block-header { padding-right: 1rem; }
+  body.home #title-block-header::after { display: none; }
+}
+
+// Category list beside the grid
+.quarto-listing-category-title { font-family: $headings-font-family; font-weight: 600; }
+.quarto-listing-category { font-family: $headings-font-family; }
+
+// ---- File card: the title block on posts ----
+body.post #title-block-header {
+  background: $file-bg; border: 2px dashed $ink; border-radius: 6px; box-shadow: none; padding: 1.5rem 1.5rem 1.1rem;
+}
+body.post #title-block-header::before {
+  content: "\2702  clip and save"; position: absolute; top: -.75rem; left: 1rem; padding: 0 .4rem;
+  background: $board; font-family: $mono-font; font-size: .75rem; color: $body-color;
+}
+body.post #title-block-header .quarto-title::before {
+  content: "FILE CARD"; display: inline-block; margin-bottom: .7rem; padding: .15rem .6rem;
+  background: #111; color: $yellow; font-family: $display-font; font-size: .8rem; letter-spacing: .1em;
+}
+body.post #title-block-header h1.title { color: $headings-color; text-shadow: none; font-size: 2rem; }
+body.post #title-block-header .description { color: $body-color; font-style: italic; }
+body.post #title-block-header .quarto-categories { margin-top: .6rem; }
+body.post #title-block-header .quarto-title-meta-heading { font-family: $mono-font; font-weight: 700; text-transform: uppercase; color: $body-color; opacity: 1; font-size: .8rem; margin-top: .8rem; }
+body.post #title-block-header .quarto-title-meta-contents { font-family: $mono-font; font-size: .9rem; color: $body-color; }
+body.post #title-block-header .quarto-title-meta-contents p { margin-bottom: 0; }
+
+// ---- Inside posts ----
+main figure img, main p > img { border: 3px solid $ink; border-radius: 8px; box-shadow: 5px 5px 0 $ink; margin-bottom: 8px; }
+figcaption { font-size: .9rem; }
+blockquote { border-left: 5px solid $yellow; }
+.nav-footer { border-top: 3px solid $yellow; font-size: .9rem; }

@@ -1,0 +1,13 @@
+# Settings shared by every post.
+
+# Reuse saved results for posts with R or Python code, so the build server needs neither.
+freeze: auto
+
+# Lets the theme style post headers as file cards.
+body-classes: post
+
+toc: true
+toc-title: "In this post"
+toc-depth: 2
+link-citations: true
+title-block-categories: true

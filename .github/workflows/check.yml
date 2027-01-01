@@ -1,0 +1,36 @@
+name: Check pull request
+
+# Builds the site with the proposed changes, without publishing anything.
+# Runs with a read-only token, so it is safe for pull requests from forks.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          tinytex: false
+
+      - name: Render the site
+        uses: quarto-dev/quarto-actions/render@v2
+
+      - name: Upload the built site as a preview
+        uses: actions/upload-artifact@v7
+        with:
+          name: site-preview
+          path: _site
+          retention-days: 14

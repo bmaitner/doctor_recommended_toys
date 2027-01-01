@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+// Light palette: white pegboard, black outlines, toy-aisle primaries
+$board: #fdfdfb;        // page background
+$dot: #e2e2dd;          // pegboard holes
+$ink: #111111;          // outlines and hard shadows
+$card: #ffffff;         // card faces
+$file-bg: #fff8e1;      // file card on posts
+$red: #e3262b;
+$yellow: #ffd91a;
+$cyan: #18b5e6;
+
+$body-bg: $board;
+$body-color: #1a1a1a;
+$link-color: #0a6a9c;
+$headings-color: #111111;
+$navbar-bg: #111111;
+$navbar-fg: #ffffff;
+$navbar-hl: $yellow;
+$footer-bg: #f1f1ec;

@@ -1,0 +1,52 @@
+project:
+  type: website
+  # Only these files become pages. README.md and CONTRIBUTING.md are for GitHub, not the site.
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+    - "posts/**/*.md"
+    - "!posts/_template/"
+
+website:
+  title: "Doctor Recommended Toys"
+  description: "Academics writing about toys, action figures and play."
+  # Change this (and see README, "Custom domain") when the domain is connected.
+  site-url: https://bmaitner.github.io/doctor_recommended_toys/
+  repo-url: https://github.com/bmaitner/doctor_recommended_toys
+  repo-actions: [edit, issue]
+  favicon: assets/favicon.svg
+  open-graph:
+    locale: en_US
+    site-name: "Doctor Recommended Toys"
+  twitter-card: true
+  search: true
+
+  navbar:
+    right:
+      - text: "Posts"
+        href: index.qmd
+      - text: "About"
+        href: about.qmd
+      - text: "Write for us"
+        href: contribute.qmd
+      - icon: rss
+        href: index.xml
+        aria-label: RSS feed
+      - icon: github
+        href: https://github.com/bmaitner/doctor_recommended_toys
+        aria-label: GitHub repository
+
+  page-footer:
+    left: "Doctor, from the Latin *docere*: to teach."
+    right: "Built with [Quarto](https://quarto.org/). [Write for us](/contribute.qmd)."
+
+format:
+  html:
+    theme:
+      light: [flatly, theme/palette-light.scss, theme/pegwall.scss]
+      dark: [darkly, theme/palette-dark.scss, theme/pegwall.scss]
+    respect-user-color-scheme: true
+    toc: false
+    lang: en
+    canonical-url: true
+    link-external-newwindow: true

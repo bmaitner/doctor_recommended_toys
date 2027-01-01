@@ -1,0 +1,17 @@
+---
+title: "Doctor Recommended Toys"
+subtitle: "Academics discussing toys."
+pagetitle: "Doctor Recommended Toys: academics on toys, action figures and play"
+description: "Toys, action figures and play, seen through the lens of each author's research."
+listing:
+  contents: posts
+  sort: "date desc"
+  template: theme/peg-wall.ejs
+  categories: true
+  feed: true
+  date-format: "MMMM D, YYYY"
+  page-size: 12
+body-classes: home
+---
+
+Do research and have something to say about a toy? [Write for us](contribute.qmd).

@@ -1,0 +1,40 @@
+```{=html}
+<!-- Home page post grid: each post hangs on the wall as a carded figure. Styled in theme/pegwall.scss. -->
+<div class="peg-wall list">
+<% for (const [i, item] of items.entries()) { %>
+<% const authors = Array.isArray(item.author) ? item.author.join(", ") : (item.author || ""); %>
+<% const cats = Array.isArray(item.categories) ? item.categories : (item.categories ? [item.categories] : []); %>
+  <article class="peg-card peg-c<%= i % 3 %>" <%= metadataAttrs(item) %>>
+    <% if (i === 0) { %><div class="peg-new" aria-hidden="true">NEW!</div><% } %>
+    <a class="peg-link no-external" href="<%- item.path %>">
+      <div class="peg-tab"><i></i></div>
+      <div class="peg-stripe"></div>
+      <div class="peg-blister">
+        <% if (item.image) { %>
+        <img src="<%- item.image %>" alt="<%= item['image-alt'] || '' %>" loading="lazy">
+        <% } else { %>
+        <svg viewBox="0 0 80 100" aria-hidden="true">
+          <g stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+            <line x1="40" y1="6" x2="40" y2="16"/><circle cx="40" cy="6" r="3" fill="#e3262b"/>
+            <rect x="22" y="16" width="36" height="26" rx="6" fill="#ffd91a"/>
+            <rect x="18" y="46" width="44" height="30" rx="6" fill="#18b5e6"/>
+            <rect x="6" y="48" width="10" height="24" rx="5" fill="#ffd91a"/><rect x="64" y="48" width="10" height="24" rx="5" fill="#ffd91a"/>
+            <rect x="24" y="78" width="12" height="18" rx="4" fill="#e3262b"/><rect x="44" y="78" width="12" height="18" rx="4" fill="#e3262b"/>
+            <rect x="30" y="54" width="20" height="12" rx="2" fill="#fff"/>
+          </g>
+          <circle cx="32" cy="27" r="3.5" fill="#111"/><circle cx="48" cy="27" r="3.5" fill="#111"/>
+          <path d="M33 35h14" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <% } %>
+      </div>
+      <h3 class="peg-title no-anchor listing-title"><%= item.title %></h3>
+      <% if (item.description) { %><p class="peg-desc listing-description"><%= item.description %></p><% } %>
+      <p class="peg-meta"><span class="listing-author"><%= authors %></span><% if (authors && item.date) { %> · <% } %><span class="listing-date"><%= item.date %></span></p>
+      <div class="peg-tags listing-categories">
+        <% for (const cat of cats) { %><span class="peg-tag"><%= cat %></span><% } %>
+      </div>
+    </a>
+  </article>
+<% } %>
+</div>
+```

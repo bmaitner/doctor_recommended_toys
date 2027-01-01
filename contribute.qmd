@@ -1,0 +1,8 @@
+---
+title: "Write for us"
+pagetitle: "Write for Doctor Recommended Toys"
+description: "How to contribute a post to Doctor Recommended Toys, using only a web browser and Markdown."
+toc: true
+---
+
+{{< include CONTRIBUTING.md >}}

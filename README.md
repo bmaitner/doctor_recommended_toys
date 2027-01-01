@@ -1,0 +1,59 @@
+# Doctor Recommended Toys
+
+A blog where academics write about toys, action figures and play. Built with [Quarto](https://quarto.org/) and hosted on GitHub Pages.
+
+**Want to write a post?** See [CONTRIBUTING.md](CONTRIBUTING.md). You only need a web browser.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `_quarto.yml` | Site settings: title, navbar, footer, theme |
+| `index.qmd` | Home page, which lists the posts |
+| `about.qmd`, `contribute.qmd` | Static pages. `contribute.qmd` shows `CONTRIBUTING.md`, so edit that file |
+| `posts/YYYY-MM-DD-short-title/` | One folder per post: `index.md` or `index.qmd`, plus its images and `references.bib` |
+| `posts/_template/` | Starting point for a new post. Not published |
+| `posts/_metadata.yml` | Settings shared by all posts |
+| `theme/` | Colours (`palette-light.scss`, `palette-dark.scss`), shared styling (`pegwall.scss`) and the home page post grid (`peg-wall.ejs`) |
+| `.github/workflows/` | `publish.yml` builds and publishes on every push to `main`; `check.yml` test-builds pull requests |
+
+Only the files listed under `render:` in `_quarto.yml` become pages. A new top-level `.qmd` file is picked up automatically; a top-level `.md` file is not.
+
+## Preview locally
+
+Install [Quarto](https://quarto.org/docs/get-started/) (recent versions of RStudio include it), then:
+
+```
+quarto preview
+```
+
+## How publishing works
+
+Pushing to `main` runs `publish.yml`, which renders the site and pushes the result to the `gh-pages` branch. GitHub Pages serves that branch.
+
+One-time setup, after the first successful run: **Settings > Pages > Build and deployment > Source: Deploy from a branch**, branch `gh-pages`, folder `/ (root)`.
+
+Posts with R or Python code are not run on the build server. Authors render locally and commit the `_freeze/` folder.
+
+## Reviewing contributions
+
+- Pull requests from contributors are test-built by `check.yml`. A first-time contributor's check waits for an editor to click **Approve and run**.
+- `.github/CODEOWNERS` lists the editors who are asked to review. To require a review before merging, add a branch protection rule or ruleset for `main` under **Settings > Branches**.
+
+## Custom domain
+
+When the domain is ready:
+
+1. **Settings > Pages > Custom domain**: enter the domain and save. Do this before changing DNS.
+2. Add a file called `CNAME` at the top of this repository containing only the domain, and list it in `_quarto.yml`:
+
+   ```yaml
+   project:
+     resources:
+       - CNAME
+   ```
+
+   Without this, each publish removes the domain setting from the `gh-pages` branch.
+3. Change `site-url` in `_quarto.yml` to `https://<your domain>/`.
+4. At the registrar, point the domain at GitHub Pages as described in [GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+5. Tick **Enforce HTTPS** once GitHub offers it.

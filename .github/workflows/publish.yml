@@ -1,0 +1,36 @@
+name: Render and publish
+
+on:
+  push:
+    branches: main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          # LaTeX is only needed for PDF output, which this site doesn't build.
+          tinytex: false
+
+      # Posts with R or Python code are rendered on the author's machine and their
+      # results committed in _freeze/, so no language runtimes are installed here.
+
+      - name: Render and publish to the gh-pages branch
+        uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

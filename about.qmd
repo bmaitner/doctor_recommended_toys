@@ -1,0 +1,25 @@
+---
+title: "About"
+pagetitle: "About Doctor Recommended Toys"
+description: "What Doctor Recommended Toys is, who writes it, and where the name comes from."
+---
+
+## What this is
+
+Doctor Recommended Toys is a blog where academics write about toys, action figures and play. Each post looks at a toy through the lens of the author's own field.
+
+## Who writes it
+
+The blog was started by [Brian Maitner](https://bmaitner.github.io/), an ecologist at the University of South Florida St. Petersburg. Posts come from researchers in any discipline, and each post is signed by its author.
+
+If you hold or are working towards a research degree, or do research for a living, you're welcome to [write for us](contribute.qmd).
+
+## About the name
+
+"Doctor" comes from the Latin *docere*, to teach. It was a title for scholars licensed to teach in the medieval universities long before it became the everyday word for a physician. The doctors here are the original kind.
+
+So the recommendations are scholarly ones. Posts aren't medical or safety advice, and writing about a toy isn't an endorsement of it. Opinions belong to each post's author, not to their employer.
+
+## Corrections
+
+Spotted a mistake? Use the "Report an issue" link on any page, or [open an issue on GitHub](https://github.com/bmaitner/doctor_recommended_toys/issues).
